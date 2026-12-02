@@ -1,0 +1,138 @@
+:root {
+  --turf-950: #022c22;
+  --turf-900: #064e3b;
+  --turf-800: #065f46;
+  --turf-700: #047857;
+  --turf-600: #059669;
+  --slate-950: #020617;
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --surface-bg: #f1f5f9;
+  --surface-card: #ffffff;
+  --border-subtle: #e2e8f0;
+}
+
+html, body {
+  font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--surface-bg);
+  color: var(--slate-900);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* 等幅数字: オッズ・勝率・期待値・回収率・収支の桁揃え */
+.tabular-nums,
+.num-mono {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* ヒーローオーバーレイ（競走馬の躍動感を残しつつテキスト可読性を確保） */
+.turf-hero-overlay {
+  background: linear-gradient(
+    95deg,
+    rgba(2, 44, 34, 0.94) 0%,
+    rgba(6, 78, 59, 0.84) 42%,
+    rgba(15, 23, 42, 0.58) 72%,
+    rgba(15, 23, 42, 0.35) 100%
+  );
+}
+
+@media (max-width: 768px) {
+  .turf-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(2, 44, 34, 0.90) 0%,
+      rgba(6, 78, 59, 0.78) 50%,
+      rgba(15, 23, 42, 0.92) 100%
+    );
+  }
+}
+
+/* 予想印バッジ */
+.mark-honmei   { background: #dc2626; color: #ffffff; }
+.mark-taikou   { background: #2563eb; color: #ffffff; }
+.mark-tanana   { background: #d97706; color: #ffffff; }
+.mark-renshita { background: #475569; color: #ffffff; }
+.mark-ana      { background: #7c3aed; color: #ffffff; }
+
+/* JRA 枠番カラー */
+.waku-1 { background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; }
+.waku-2 { background: #1e293b; color: #ffffff; }
+.waku-3 { background: #dc2626; color: #ffffff; }
+.waku-4 { background: #2563eb; color: #ffffff; }
+.waku-5 { background: #eab308; color: #0f172a; }
+.waku-6 { background: #16a34a; color: #ffffff; }
+.waku-7 { background: #f97316; color: #ffffff; }
+.waku-8 { background: #ec4899; color: #ffffff; }
+
+/* アクティブタブ・ピル */
+.tab-active {
+  background-color: var(--turf-800);
+  color: #ffffff;
+  box-shadow: 0 1px 4px rgba(6, 95, 70, 0.25);
+}
+
+.race-pill-active {
+  background-color: var(--turf-800);
+  color: #ffffff;
+  border-color: var(--turf-800);
+  box-shadow: 0 2px 6px rgba(6, 95, 70, 0.28);
+}
+
+/* 4軸ミニバー */
+.mini-bar-track {
+  height: 4px;
+  background-color: #e2e8f0;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.mini-bar-fill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.2s ease;
+}
+
+/* スクロールバー非表示（横スクロール領域用） */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 的中印バッジ（AI的中 / オレ的中） */
+.badge-ai-hit {
+  background: #059669;
+  color: #ffffff;
+  border: 1px solid #047857;
+}
+.badge-user-hit {
+  background: #0284c7;
+  color: #ffffff;
+  border: 1px solid #0369a1;
+}
+.badge-double-hit {
+  background: linear-gradient(90deg, #059669 0%, #0284c7 100%);
+  color: #ffffff;
+  border: 1px solid #0f766e;
+}
+
+/* キーボードキーバッジ */
+.kbd-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.35rem;
+  height: 1.25rem;
+  padding: 0 0.3rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #475569;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-bottom-width: 2px;
+  border-radius: 0.25rem;
+}

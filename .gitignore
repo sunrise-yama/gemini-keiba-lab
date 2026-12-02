@@ -1,0 +1,14 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ローカルキャッシュ・学習済みモデル一時物
+cache/
+models/*.pkl
+models/*.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db

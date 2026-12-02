@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gemini-keiba-lab.local/schemas/keiba_data.schema.json",
+  "title": "GEMINI KEIBA LAB データ契約 (keiba_data.json)",
+  "description": "Python予想・集計パイプラインが出力し、閲覧専用フロントエンドが読み込む統一JSONスキーマ",
+  "type": "object",
+  "required": ["schemaVersion", "updatedAt", "mode", "weekend", "races", "history"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "JSON生成日時（JST ISO8601）"
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["sample", "live"],
+      "description": "sample=検証用サンプルデータ / live=Pythonパイプライン生成データ"
+    },
+    "modelInfo": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "trainedUntil": { "type": "string" },
+        "featuresCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "weekend": {
+      "type": "object",
+      "required": ["days", "venues"],
+      "properties": {
+        "days": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["key", "label", "date"],
+            "properties": {
+              "key": { "type": "string", "enum": ["sat", "sun"] },
+              "label": { "type": "string" },
+              "date": { "type": "string", "format": "date" }
+            }
+          }
+        },
+        "venues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "turfCondition", "dirtCondition", "cushion"],
+            "properties": {
+              "name": { "type": "string" },
+              "turfCondition": { "type": "string" },
+              "dirtCondition": { "type": "string" },
+              "cushion": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "races": {
+      "type": "object",
+      "description": "キー形式: '{day}-{venue}-{raceNum}' (例: 'sun-東京-11')",
+      "additionalProperties": {
+        "$ref": "#/$defs/race"
+      }
+    },
+    "history": {
+      "type": "array",
+      "description": "レース前予想と確定払戻金を照合済みの戦績ログ（新しい日付順）",
+      "items": {
+        "$ref": "#/$defs/historyItem"
+      }
+    }
+  },
+  "$defs": {
+    "race": {
+      "type": "object",
+      "required": [
+        "id", "day", "date", "venue", "raceNum", "name", "grade",
+        "surface", "distance", "condition", "time", "confidence",
+        "analysisMode", "predictedAt", "horses", "rationale", "bets"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "day": { "type": "string", "enum": ["sat", "sun"] },
+        "date": { "type": "string", "format": "date" },
+        "venue": { "type": "string" },
+        "raceNum": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "name": { "type": "string" },
+        "grade": { "type": "string", "enum": ["G1", "G2", "G3", "L", "OP", "特別", "平場"] },
+        "surface": { "type": "string", "enum": ["芝", "ダート", "障害"] },
+        "distance": { "type": "integer", "minimum": 800 },
+        "condition": { "type": "string", "enum": ["良", "稍重", "重", "不良"] },
+        "time": { "type": "string" },
+        "confidence": { "type": "string", "enum": ["S", "A", "B", "C"] },
+        "analysisMode": { "type": "string" },
+        "predictedAt": { "type": "string", "format": "date-time" },
+        "horses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["waku", "num", "name", "jockey", "mark", "winProb", "odds", "ev", "scores"],
+            "properties": {
+              "waku": { "type": "integer", "minimum": 1, "maximum": 8 },
+              "num": { "type": "integer", "minimum": 1, "maximum": 18 },
+              "name": { "type": "string" },
+              "jockey": { "type": "string" },
+              "trainer": { "type": "string" },
+              "mark": { "type": "string", "enum": ["◎", "○", "▲", "△", "☆", ""] },
+              "winProb": { "type": "number", "minimum": 0, "maximum": 100 },
+              "odds": { "type": "number", "minimum": 1.0 },
+              "ev": { "type": "number", "minimum": 0 },
+              "scores": {
+                "type": "object",
+                "required": ["past", "course", "track", "training"],
+                "properties": {
+                  "past": { "type": "number", "minimum": 0, "maximum": 100 },
+                  "course": { "type": "number", "minimum": 0, "maximum": 100 },
+                  "track": { "type": "number", "minimum": 0, "maximum": 100 },
+                  "training": { "type": "number", "minimum": 0, "maximum": 100 }
+                }
+              }
+            }
+          }
+        },
+        "rationale": {
+          "type": "object",
+          "required": ["past", "course", "track", "pedigree", "news"],
+          "properties": {
+            "past": { "type": "string" },
+            "course": { "type": "string" },
+            "track": { "type": "string" },
+            "pedigree": { "type": "string" },
+            "news": { "type": "string", "description": "重賞・メイン用の定性メモ（調教・陣営コメント・公開記事要約）" }
+          }
+        },
+        "bets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type", "combo", "amount", "expectedReturn"],
+            "properties": {
+              "type": { "type": "string" },
+              "combo": { "type": "string" },
+              "amount": { "type": "integer", "minimum": 100 },
+              "expectedReturn": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "historyItem": {
+      "type": "object",
+      "required": [
+        "id", "date", "venue", "raceNum", "name", "surface", "condition",
+        "cls", "betType", "confidence", "honmei", "bet", "stake", "hit", "payout", "note"
+      ],
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "venue": { "type": "string" },
+        "raceNum": { "type": "integer", "minimum": 1, "maximum": 12 },
+        "name": { "type": "string" },
+        "surface": { "type": "string", "enum": ["芝", "ダート", "障害"] },
+        "condition": { "type": "string", "enum": ["良", "稍重", "重", "不良"] },
+        "cls": { "type": "string", "enum": ["重賞", "特別", "平場"] },
+        "betType": { "type": "string", "enum": ["win", "quinella", "trio", "wide"] },
+        "confidence": { "type": "string", "enum": ["S", "A", "B", "C"] },
+        "honmei": { "type": "string" },
+        "bet": { "type": "string" },
+        "stake": { "type": "integer", "default": 1000, "minimum": 100 },
+        "hit": { "type": "boolean" },
+        "payout": { "type": "integer", "minimum": 0 },
+        "predictedAt": { "type": "string", "format": "date-time" },
+        "settledAt": { "type": "string", "format": "date-time" },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

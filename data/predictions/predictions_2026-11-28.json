@@ -1,0 +1,6034 @@
+{
+  "weekendStart": "2026-11-28",
+  "predictedAt": "2026-12-02T16:46:51+09:00",
+  "weekend": {
+    "days": [
+      {
+        "key": "sat",
+        "label": "土曜 11/28",
+        "date": "2026-11-28"
+      },
+      {
+        "key": "sun",
+        "label": "日曜 11/29",
+        "date": "2026-11-29"
+      }
+    ],
+    "venues": [
+      {
+        "name": "東京",
+        "turfCondition": "良",
+        "dirtCondition": "稍重",
+        "cushion": "取得値なし（公開情報）"
+      },
+      {
+        "name": "京都",
+        "turfCondition": "良",
+        "dirtCondition": "稍重",
+        "cushion": "取得値なし（公開情報）"
+      }
+    ]
+  },
+  "races": {
+    "sat-東京-1": {
+      "id": "sat-東京-1",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 1,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1600,
+      "condition": "稍重",
+      "time": "09:50",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "エプリダルジャン",
+          "jockey": "菅原明",
+          "trainer": "高木",
+          "mark": "◎",
+          "winProb": 16.2,
+          "odds": 12.0,
+          "ev": 1.94,
+          "scores": {
+            "past": 80,
+            "course": 84,
+            "track": 69,
+            "training": 85
+          }
+        },
+        {
+          "waku": 7,
+          "num": 10,
+          "name": "ブルーサンタ",
+          "jockey": "戸崎圭",
+          "trainer": "斎藤誠",
+          "mark": "○",
+          "winProb": 12.1,
+          "odds": 12.0,
+          "ev": 1.46,
+          "scores": {
+            "past": 66,
+            "course": 84,
+            "track": 69,
+            "training": 84
+          }
+        },
+        {
+          "waku": 6,
+          "num": 7,
+          "name": "パテアル",
+          "jockey": "長浜",
+          "trainer": "浅利",
+          "mark": "▲",
+          "winProb": 11.9,
+          "odds": 12.0,
+          "ev": 1.43,
+          "scores": {
+            "past": 82,
+            "course": 72,
+            "track": 69,
+            "training": 84
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "レジームチェンジ",
+          "jockey": "ビュイ",
+          "trainer": "鹿戸",
+          "mark": "△",
+          "winProb": 11.4,
+          "odds": 12.0,
+          "ev": 1.37,
+          "scores": {
+            "past": 82,
+            "course": 72,
+            "track": 64,
+            "training": 85
+          }
+        },
+        {
+          "waku": 8,
+          "num": 12,
+          "name": "ギルデッドグロス",
+          "jockey": "ルメー",
+          "trainer": "黒岩",
+          "mark": "☆",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 78,
+            "course": 84,
+            "track": 69,
+            "training": 85
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎エプリダルジャンは過去走スコア80点。AI勝率16.2%・期待値1.94で最上位評価。",
+        "course": "東京ダート1600mにおけるコース適性スコア84点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 菅原明・調教師 高木・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "3",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "3 - 10, 7",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050701"
+    },
+    "sat-東京-2": {
+      "id": "sat-東京-2",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 2,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "稍重",
+      "time": "10:25",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "アルデシンザン",
+          "jockey": "プーシ",
+          "trainer": "矢野",
+          "mark": "◎",
+          "winProb": 16.0,
+          "odds": 12.0,
+          "ev": 1.92,
+          "scores": {
+            "past": 76,
+            "course": 74,
+            "track": 74,
+            "training": 82
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "クロダテ",
+          "jockey": "ビュイ",
+          "trainer": "田中博",
+          "mark": "○",
+          "winProb": 11.5,
+          "odds": 12.0,
+          "ev": 1.38,
+          "scores": {
+            "past": 76,
+            "course": 80,
+            "track": 69,
+            "training": 86
+          }
+        },
+        {
+          "waku": 7,
+          "num": 12,
+          "name": "コスモツクヨミ",
+          "jockey": "横山武",
+          "trainer": "深山",
+          "mark": "▲",
+          "winProb": 10.8,
+          "odds": 12.0,
+          "ev": 1.29,
+          "scores": {
+            "past": 80,
+            "course": 70,
+            "track": 64,
+            "training": 83
+          }
+        },
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "ヴォーチェカノーラ",
+          "jockey": "横山典",
+          "trainer": "村田",
+          "mark": "△",
+          "winProb": 9.3,
+          "odds": 12.0,
+          "ev": 1.11,
+          "scores": {
+            "past": 82,
+            "course": 76,
+            "track": 69,
+            "training": 82
+          }
+        },
+        {
+          "waku": 4,
+          "num": 6,
+          "name": "イントゥーザブルー",
+          "jockey": "佐々木",
+          "trainer": "清水英",
+          "mark": "☆",
+          "winProb": 9.0,
+          "odds": 12.0,
+          "ev": 1.08,
+          "scores": {
+            "past": 73,
+            "course": 76,
+            "track": 69,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アルデシンザンは過去走スコア76点。AI勝率16.0%・期待値1.92で最上位評価。",
+        "course": "東京ダート1400mにおけるコース適性スコア74点。",
+        "track": "馬場状態「稍重」での適性スコア74点。",
+        "pedigree": "騎手 プーシ・調教師 矢野・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "2",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "2 - 13, 12",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050702"
+    },
+    "sat-東京-3": {
+      "id": "sat-東京-3",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 3,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1800,
+      "condition": "良",
+      "time": "10:50",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 7,
+          "num": 14,
+          "name": "フォンテキアーラ",
+          "jockey": "マーカ",
+          "trainer": "栗田",
+          "mark": "◎",
+          "winProb": 11.7,
+          "odds": 12.0,
+          "ev": 1.4,
+          "scores": {
+            "past": 85,
+            "course": 80,
+            "track": 81,
+            "training": 86
+          }
+        },
+        {
+          "waku": 6,
+          "num": 12,
+          "name": "ロジヴィジョン",
+          "jockey": "バルザ",
+          "trainer": "加藤征",
+          "mark": "○",
+          "winProb": 11.3,
+          "odds": 12.0,
+          "ev": 1.36,
+          "scores": {
+            "past": 83,
+            "course": 80,
+            "track": 81,
+            "training": 86
+          }
+        },
+        {
+          "waku": 7,
+          "num": 15,
+          "name": "カーラベッリーナ",
+          "jockey": "津村",
+          "trainer": "千葉",
+          "mark": "▲",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 88,
+            "course": 84,
+            "track": 81,
+            "training": 85
+          }
+        },
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "ウイニングレイ",
+          "jockey": "松岡",
+          "trainer": "戸田",
+          "mark": "△",
+          "winProb": 6.9,
+          "odds": 12.0,
+          "ev": 0.82,
+          "scores": {
+            "past": 76,
+            "course": 88,
+            "track": 82,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 16,
+          "name": "オーケーパートナー",
+          "jockey": "プーシ",
+          "trainer": "相沢",
+          "mark": "☆",
+          "winProb": 6.2,
+          "odds": 12.0,
+          "ev": 0.75,
+          "scores": {
+            "past": 83,
+            "course": 69,
+            "track": 64,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎フォンテキアーラは過去走スコア85点。AI勝率11.7%・期待値1.40で最上位評価。",
+        "course": "東京芝1800mにおけるコース適性スコア80点。",
+        "track": "馬場状態「良」での適性スコア81点。",
+        "pedigree": "騎手 マーカ・調教師 栗田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "14",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "14 - 12, 15",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050703"
+    },
+    "sat-東京-4": {
+      "id": "sat-東京-4",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 4,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "稍重",
+      "time": "11:20",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 7,
+          "num": 7,
+          "name": "パルジャニア",
+          "jockey": "丹内",
+          "trainer": "清水英",
+          "mark": "◎",
+          "winProb": 11.1,
+          "odds": 12.0,
+          "ev": 1.34,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 6,
+          "name": "キャラメルハート",
+          "jockey": "菊沢",
+          "trainer": "佐藤吉",
+          "mark": "○",
+          "winProb": 10.9,
+          "odds": 12.0,
+          "ev": 1.31,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "メイクユーハッピー",
+          "jockey": "木幡育",
+          "trainer": "三樹",
+          "mark": "▲",
+          "winProb": 10.8,
+          "odds": 12.0,
+          "ev": 1.29,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 7,
+          "num": 8,
+          "name": "レグルステソーロ",
+          "jockey": "木幡巧",
+          "trainer": "牧",
+          "mark": "△",
+          "winProb": 10.4,
+          "odds": 12.0,
+          "ev": 1.24,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "カルネアデス",
+          "jockey": "石神道",
+          "trainer": "茶木",
+          "mark": "☆",
+          "winProb": 10.2,
+          "odds": 12.0,
+          "ev": 1.23,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎パルジャニアは過去走スコア68点。AI勝率11.1%・期待値1.34で最上位評価。",
+        "course": "東京ダート1400mにおけるコース適性スコア70点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 丹内・調教師 清水英・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 6, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050704"
+    },
+    "sat-東京-5": {
+      "id": "sat-東京-5",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 5,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1400,
+      "condition": "良",
+      "time": "12:10",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 6,
+          "num": 7,
+          "name": "チャリス",
+          "jockey": "木幡育",
+          "trainer": "松永康",
+          "mark": "◎",
+          "winProb": 9.5,
+          "odds": 12.0,
+          "ev": 1.14,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ハットキャッツアイ",
+          "jockey": "菊沢",
+          "trainer": "菊沢",
+          "mark": "○",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "パパコレア",
+          "jockey": "石神道",
+          "trainer": "村田",
+          "mark": "▲",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "アルテミスデフォレ",
+          "jockey": "プーシ",
+          "trainer": "青木",
+          "mark": "△",
+          "winProb": 8.8,
+          "odds": 12.0,
+          "ev": 1.06,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "ドゥミセック",
+          "jockey": "横山武",
+          "trainer": "牧浦",
+          "mark": "☆",
+          "winProb": 8.7,
+          "odds": 12.0,
+          "ev": 1.04,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎チャリスは過去走スコア68点。AI勝率9.5%・期待値1.14で最上位評価。",
+        "course": "東京芝1400mにおけるコース適性スコア70点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 木幡育・調教師 松永康・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 4, 6",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050705"
+    },
+    "sat-東京-6": {
+      "id": "sat-東京-6",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 6,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1600,
+      "condition": "稍重",
+      "time": "12:40",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 7,
+          "num": 7,
+          "name": "ファインハイト",
+          "jockey": "マーカ",
+          "trainer": "古賀大",
+          "mark": "◎",
+          "winProb": 13.7,
+          "odds": 12.0,
+          "ev": 1.64,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 6,
+          "name": "リアライズアビオン",
+          "jockey": "プーシ",
+          "trainer": "手塚久",
+          "mark": "○",
+          "winProb": 13.4,
+          "odds": 12.0,
+          "ev": 1.61,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ラウンドアバウト",
+          "jockey": "菊沢",
+          "trainer": "武市",
+          "mark": "▲",
+          "winProb": 13.4,
+          "odds": 12.0,
+          "ev": 1.6,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 8,
+          "num": 8,
+          "name": "サムフィールド",
+          "jockey": "佐々木",
+          "trainer": "鈴木慎",
+          "mark": "△",
+          "winProb": 12.7,
+          "odds": 12.0,
+          "ev": 1.52,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "フロッピーディスク",
+          "jockey": "丹内",
+          "trainer": "小笠",
+          "mark": "☆",
+          "winProb": 12.5,
+          "odds": 12.0,
+          "ev": 1.5,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ファインハイトは過去走スコア68点。AI勝率13.7%・期待値1.64で最上位評価。",
+        "course": "東京ダート1600mにおけるコース適性スコア70点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 マーカ・調教師 古賀大・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 6, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050706"
+    },
+    "sat-東京-7": {
+      "id": "sat-東京-7",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 7,
+      "name": "3歳以上1勝クラス",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 2100,
+      "condition": "稍重",
+      "time": "13:10",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "パンキー",
+          "jockey": "木幡巧",
+          "trainer": "茶木",
+          "mark": "◎",
+          "winProb": 14.7,
+          "odds": 12.0,
+          "ev": 1.76,
+          "scores": {
+            "past": 86,
+            "course": 74,
+            "track": 69,
+            "training": 82
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "エマージェンス",
+          "jockey": "佐々木",
+          "trainer": "田中勝",
+          "mark": "○",
+          "winProb": 13.0,
+          "odds": 12.0,
+          "ev": 1.56,
+          "scores": {
+            "past": 74,
+            "course": 70,
+            "track": 81,
+            "training": 84
+          }
+        },
+        {
+          "waku": 6,
+          "num": 7,
+          "name": "ゴールドビリーヴ",
+          "jockey": "石神道",
+          "trainer": "鈴木慎",
+          "mark": "▲",
+          "winProb": 11.7,
+          "odds": 12.0,
+          "ev": 1.41,
+          "scores": {
+            "past": 73,
+            "course": 64,
+            "track": 81,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 11,
+          "name": "カットソロ",
+          "jockey": "古川奈",
+          "trainer": "矢作",
+          "mark": "△",
+          "winProb": 11.6,
+          "odds": 12.0,
+          "ev": 1.39,
+          "scores": {
+            "past": 82,
+            "course": 74,
+            "track": 88,
+            "training": 81
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "ジェネラスキング",
+          "jockey": "横山武",
+          "trainer": "久保田",
+          "mark": "☆",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.09,
+          "scores": {
+            "past": 68,
+            "course": 71,
+            "track": 74,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎パンキーは過去走スコア86点。AI勝率14.7%・期待値1.76で最上位評価。",
+        "course": "東京ダート2100mにおけるコース適性スコア74点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 木幡巧・調教師 茶木・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "8",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "8 - 1, 7",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050707"
+    },
+    "sat-東京-8": {
+      "id": "sat-東京-8",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 8,
+      "name": "3歳以上2勝クラス",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "13:40",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "タッセルノット",
+          "jockey": "戸崎圭",
+          "trainer": "林",
+          "mark": "◎",
+          "winProb": 13.9,
+          "odds": 12.0,
+          "ev": 1.66,
+          "scores": {
+            "past": 83,
+            "course": 85,
+            "track": 88,
+            "training": 86
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "ミッキーダムール",
+          "jockey": "ムーア",
+          "trainer": "堀",
+          "mark": "○",
+          "winProb": 11.9,
+          "odds": 12.0,
+          "ev": 1.42,
+          "scores": {
+            "past": 87,
+            "course": 84,
+            "track": 88,
+            "training": 86
+          }
+        },
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "ミーントゥビー",
+          "jockey": "松岡",
+          "trainer": "堀内",
+          "mark": "▲",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.11,
+          "scores": {
+            "past": 78,
+            "course": 79,
+            "track": 67,
+            "training": 82
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "シルバースペード",
+          "jockey": "横山和",
+          "trainer": "小野",
+          "mark": "△",
+          "winProb": 8.8,
+          "odds": 12.0,
+          "ev": 1.05,
+          "scores": {
+            "past": 70,
+            "course": 76,
+            "track": 88,
+            "training": 85
+          }
+        },
+        {
+          "waku": 5,
+          "num": 9,
+          "name": "プリムツァール",
+          "jockey": "田辺",
+          "trainer": "蛯名正",
+          "mark": "☆",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.99,
+          "scores": {
+            "past": 81,
+            "course": 84,
+            "track": 88,
+            "training": 85
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎タッセルノットは過去走スコア83点。AI勝率13.9%・期待値1.66で最上位評価。",
+        "course": "東京芝1600mにおけるコース適性スコア85点。",
+        "track": "馬場状態「良」での適性スコア88点。",
+        "pedigree": "騎手 戸崎圭・調教師 林・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "3",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "3 - 2, 5",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050708"
+    },
+    "sat-東京-9": {
+      "id": "sat-東京-9",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 9,
+      "name": "セレブレイション賞",
+      "grade": "特別",
+      "surface": "ダート",
+      "distance": 2100,
+      "condition": "稍重",
+      "time": "14:15",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 7,
+          "num": 11,
+          "name": "ウィロークリーク",
+          "jockey": "ルメー",
+          "trainer": "中舘",
+          "mark": "◎",
+          "winProb": 18.0,
+          "odds": 12.0,
+          "ev": 2.17,
+          "scores": {
+            "past": 85,
+            "course": 84,
+            "track": 81,
+            "training": 83
+          }
+        },
+        {
+          "waku": 4,
+          "num": 5,
+          "name": "ロングミックス",
+          "jockey": "横山典",
+          "trainer": "村田",
+          "mark": "○",
+          "winProb": 14.9,
+          "odds": 12.0,
+          "ev": 1.78,
+          "scores": {
+            "past": 86,
+            "course": 87,
+            "track": 69,
+            "training": 85
+          }
+        },
+        {
+          "waku": 3,
+          "num": 4,
+          "name": "ローズマイスター",
+          "jockey": "横山和",
+          "trainer": "黒岩",
+          "mark": "▲",
+          "winProb": 10.3,
+          "odds": 12.0,
+          "ev": 1.24,
+          "scores": {
+            "past": 80,
+            "course": 70,
+            "track": 70,
+            "training": 85
+          }
+        },
+        {
+          "waku": 6,
+          "num": 10,
+          "name": "アトモス",
+          "jockey": "角田和",
+          "trainer": "角田",
+          "mark": "△",
+          "winProb": 8.8,
+          "odds": 12.0,
+          "ev": 1.05,
+          "scores": {
+            "past": 72,
+            "course": 71,
+            "track": 74,
+            "training": 83
+          }
+        },
+        {
+          "waku": 4,
+          "num": 6,
+          "name": "レッドリベルタ",
+          "jockey": "津村",
+          "trainer": "庄野",
+          "mark": "☆",
+          "winProb": 7.7,
+          "odds": 12.0,
+          "ev": 0.92,
+          "scores": {
+            "past": 72,
+            "course": 79,
+            "track": 69,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ウィロークリークは過去走スコア85点。AI勝率18.0%・期待値2.17で最上位評価。",
+        "course": "東京ダート2100mにおけるコース適性スコア84点。",
+        "track": "馬場状態「稍重」での適性スコア81点。",
+        "pedigree": "騎手 ルメー・調教師 中舘・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "11",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "11 - 5, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050709"
+    },
+    "sat-東京-10": {
+      "id": "sat-東京-10",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 10,
+      "name": "シャングリラS",
+      "grade": "特別",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "稍重",
+      "time": "14:50",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "マジッククッキー",
+          "jockey": "マーカ",
+          "trainer": "加藤士",
+          "mark": "◎",
+          "winProb": 14.4,
+          "odds": 12.0,
+          "ev": 1.72,
+          "scores": {
+            "past": 92,
+            "course": 84,
+            "track": 69,
+            "training": 85
+          }
+        },
+        {
+          "waku": 1,
+          "num": 2,
+          "name": "キョウエイカンセ",
+          "jockey": "菅原明",
+          "trainer": "萱野",
+          "mark": "○",
+          "winProb": 9.3,
+          "odds": 12.0,
+          "ev": 1.12,
+          "scores": {
+            "past": 86,
+            "course": 84,
+            "track": 69,
+            "training": 84
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "サンマルノヴェル",
+          "jockey": "岩田康",
+          "trainer": "大橋",
+          "mark": "▲",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.09,
+          "scores": {
+            "past": 85,
+            "course": 84,
+            "track": 64,
+            "training": 86
+          }
+        },
+        {
+          "waku": 6,
+          "num": 11,
+          "name": "アルデトップガン",
+          "jockey": "佐々木",
+          "trainer": "田中剛",
+          "mark": "△",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.09,
+          "scores": {
+            "past": 87,
+            "course": 70,
+            "track": 69,
+            "training": 83
+          }
+        },
+        {
+          "waku": 4,
+          "num": 7,
+          "name": "ジャンヌドゥレーヴ",
+          "jockey": "中井",
+          "trainer": "角田",
+          "mark": "☆",
+          "winProb": 8.9,
+          "odds": 12.0,
+          "ev": 1.06,
+          "scores": {
+            "past": 83,
+            "course": 76,
+            "track": 88,
+            "training": 86
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎マジッククッキーは過去走スコア92点。AI勝率14.4%・期待値1.72で最上位評価。",
+        "course": "東京ダート1400mにおけるコース適性スコア84点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 マーカ・調教師 加藤士・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 2, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050710"
+    },
+    "sat-東京-11": {
+      "id": "sat-東京-11",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 11,
+      "name": "キャピタルS",
+      "grade": "OP",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "15:25",
+      "confidence": "B",
+      "analysisMode": "定量モデル + 定性メモ枠",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 7,
+          "num": 15,
+          "name": "ダノンセンチュリー",
+          "jockey": "横山和",
+          "trainer": "宮田",
+          "mark": "◎",
+          "winProb": 16.7,
+          "odds": 12.0,
+          "ev": 2.01,
+          "scores": {
+            "past": 81,
+            "course": 84,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "キョウエイブリッサ",
+          "jockey": "津村",
+          "trainer": "武市",
+          "mark": "○",
+          "winProb": 12.6,
+          "odds": 12.0,
+          "ev": 1.52,
+          "scores": {
+            "past": 79,
+            "course": 76,
+            "track": 70,
+            "training": 82
+          }
+        },
+        {
+          "waku": 6,
+          "num": 11,
+          "name": "ディアナザール",
+          "jockey": "ビュイ",
+          "trainer": "斉藤崇",
+          "mark": "▲",
+          "winProb": 12.1,
+          "odds": 12.0,
+          "ev": 1.45,
+          "scores": {
+            "past": 83,
+            "course": 72,
+            "track": 77,
+            "training": 84
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "マジックサンズ",
+          "jockey": "ムーア",
+          "trainer": "須貝",
+          "mark": "△",
+          "winProb": 9.0,
+          "odds": 12.0,
+          "ev": 1.08,
+          "scores": {
+            "past": 78,
+            "course": 70,
+            "track": 56,
+            "training": 83
+          }
+        },
+        {
+          "waku": 5,
+          "num": 9,
+          "name": "ファインライン",
+          "jockey": "丹内",
+          "trainer": "松永幹",
+          "mark": "☆",
+          "winProb": 5.0,
+          "odds": 12.0,
+          "ev": 0.6,
+          "scores": {
+            "past": 74,
+            "course": 76,
+            "track": 74,
+            "training": 79
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ダノンセンチュリーは過去走スコア81点。AI勝率16.7%・期待値2.01で最上位評価。",
+        "course": "東京芝1600mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア82点。",
+        "pedigree": "騎手 横山和・調教師 宮田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【重賞・メイン定性メモ枠】無料公開記事・追い切り評価を追記するとここに反映されます。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "15",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "15 - 6, 11",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050711"
+    },
+    "sat-東京-12": {
+      "id": "sat-東京-12",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "東京",
+      "raceNum": 12,
+      "name": "3歳以上1勝クラス",
+      "grade": "特別",
+      "surface": "芝",
+      "distance": 2400,
+      "condition": "良",
+      "time": "16:01",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "コレクテイニア",
+          "jockey": "上野",
+          "trainer": "戸田",
+          "mark": "◎",
+          "winProb": 15.8,
+          "odds": 12.0,
+          "ev": 1.9,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 69,
+            "training": 86
+          }
+        },
+        {
+          "waku": 7,
+          "num": 14,
+          "name": "ウップヘリーア",
+          "jockey": "ルメー",
+          "trainer": "黒岩",
+          "mark": "○",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.09,
+          "scores": {
+            "past": 85,
+            "course": 88,
+            "track": 91,
+            "training": 85
+          }
+        },
+        {
+          "waku": 5,
+          "num": 10,
+          "name": "エーデルゼーレ",
+          "jockey": "ムーア",
+          "trainer": "堀",
+          "mark": "▲",
+          "winProb": 8.6,
+          "odds": 12.0,
+          "ev": 1.03,
+          "scores": {
+            "past": 80,
+            "course": 80,
+            "track": 87,
+            "training": 85
+          }
+        },
+        {
+          "waku": 8,
+          "num": 16,
+          "name": "ジワタネホ",
+          "jockey": "三浦",
+          "trainer": "三樹",
+          "mark": "△",
+          "winProb": 6.8,
+          "odds": 12.0,
+          "ev": 0.82,
+          "scores": {
+            "past": 72,
+            "course": 69,
+            "track": 82,
+            "training": 82
+          }
+        },
+        {
+          "waku": 6,
+          "num": 11,
+          "name": "ボンボンベイビー",
+          "jockey": "バルザ",
+          "trainer": "矢作",
+          "mark": "☆",
+          "winProb": 6.5,
+          "odds": 12.0,
+          "ev": 0.78,
+          "scores": {
+            "past": 72,
+            "course": 84,
+            "track": 87,
+            "training": 85
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎コレクテイニアは過去走スコア98点。AI勝率15.8%・期待値1.90で最上位評価。",
+        "course": "東京芝2400mにおけるコース適性スコア69点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 上野・調教師 戸田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "5",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "5 - 14, 10",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050712"
+    },
+    "sat-京都-1": {
+      "id": "sat-京都-1",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 1,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "稍重",
+      "time": "10:05",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 10,
+          "name": "エルダークローネ",
+          "jockey": "モレイ",
+          "trainer": "西村",
+          "mark": "◎",
+          "winProb": 12.1,
+          "odds": 12.0,
+          "ev": 1.46,
+          "scores": {
+            "past": 83,
+            "course": 84,
+            "track": 69,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 15,
+          "name": "ドラゴンジョルノ",
+          "jockey": "Ｃデム",
+          "trainer": "藤原",
+          "mark": "○",
+          "winProb": 11.2,
+          "odds": 12.0,
+          "ev": 1.34,
+          "scores": {
+            "past": 84,
+            "course": 84,
+            "track": 69,
+            "training": 86
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "ムーンパッセ",
+          "jockey": "和田陽",
+          "trainer": "杉山晴",
+          "mark": "▲",
+          "winProb": 8.9,
+          "odds": 12.0,
+          "ev": 1.07,
+          "scores": {
+            "past": 77,
+            "course": 72,
+            "track": 69,
+            "training": 82
+          }
+        },
+        {
+          "waku": 6,
+          "num": 11,
+          "name": "レクリドジョワ",
+          "jockey": "田山",
+          "trainer": "新谷",
+          "mark": "△",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 80,
+            "course": 72,
+            "track": 69,
+            "training": 82
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ソリドゥス",
+          "jockey": "秋山稔",
+          "trainer": "安達",
+          "mark": "☆",
+          "winProb": 6.8,
+          "odds": 12.0,
+          "ev": 0.82,
+          "scores": {
+            "past": 69,
+            "course": 76,
+            "track": 74,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎エルダークローネは過去走スコア83点。AI勝率12.1%・期待値1.46で最上位評価。",
+        "course": "京都ダート1400mにおけるコース適性スコア84点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 モレイ・調教師 西村・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "10",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "10 - 15, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050701"
+    },
+    "sat-京都-2": {
+      "id": "sat-京都-2",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 2,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1800,
+      "condition": "稍重",
+      "time": "10:35",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "サウンドホープ",
+          "jockey": "坂井",
+          "trainer": "斉藤崇",
+          "mark": "◎",
+          "winProb": 17.1,
+          "odds": 12.0,
+          "ev": 2.05,
+          "scores": {
+            "past": 88,
+            "course": 72,
+            "track": 69,
+            "training": 82
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "ベラジオアゲーラ",
+          "jockey": "北村友",
+          "trainer": "上村",
+          "mark": "○",
+          "winProb": 13.0,
+          "odds": 12.0,
+          "ev": 1.56,
+          "scores": {
+            "past": 83,
+            "course": 84,
+            "track": 69,
+            "training": 86
+          }
+        },
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "ハルカカナタ",
+          "jockey": "Ｃデム",
+          "trainer": "秋山",
+          "mark": "▲",
+          "winProb": 9.7,
+          "odds": 12.0,
+          "ev": 1.17,
+          "scores": {
+            "past": 81,
+            "course": 76,
+            "track": 69,
+            "training": 83
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ブラックブレット",
+          "jockey": "河原田",
+          "trainer": "羽月",
+          "mark": "△",
+          "winProb": 9.6,
+          "odds": 12.0,
+          "ev": 1.15,
+          "scores": {
+            "past": 68,
+            "course": 66,
+            "track": 64,
+            "training": 79
+          }
+        },
+        {
+          "waku": 8,
+          "num": 11,
+          "name": "リメンバーホープ",
+          "jockey": "松山",
+          "trainer": "武英",
+          "mark": "☆",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 62,
+            "course": 72,
+            "track": 69,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎サウンドホープは過去走スコア88点。AI勝率17.1%・期待値2.05で最上位評価。",
+        "course": "京都ダート1800mにおけるコース適性スコア72点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 坂井・調教師 斉藤崇・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "3",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "3 - 5, 8",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050702"
+    },
+    "sat-京都-3": {
+      "id": "sat-京都-3",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 3,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "11:05",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 8,
+          "num": 15,
+          "name": "ブロッサムスピア",
+          "jockey": "モレイ",
+          "trainer": "藤岡健",
+          "mark": "◎",
+          "winProb": 12.2,
+          "odds": 12.0,
+          "ev": 1.46,
+          "scores": {
+            "past": 83,
+            "course": 84,
+            "track": 88,
+            "training": 85
+          }
+        },
+        {
+          "waku": 7,
+          "num": 14,
+          "name": "ガヤーズランボー",
+          "jockey": "川須",
+          "trainer": "秋山",
+          "mark": "○",
+          "winProb": 9.4,
+          "odds": 12.0,
+          "ev": 1.13,
+          "scores": {
+            "past": 55,
+            "course": 72,
+            "track": 82,
+            "training": 82
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "ランゲ",
+          "jockey": "富田",
+          "trainer": "石橋",
+          "mark": "▲",
+          "winProb": 9.2,
+          "odds": 12.0,
+          "ev": 1.11,
+          "scores": {
+            "past": 80,
+            "course": 76,
+            "track": 81,
+            "training": 85
+          }
+        },
+        {
+          "waku": 4,
+          "num": 7,
+          "name": "ナジュム",
+          "jockey": "松山",
+          "trainer": "角田",
+          "mark": "△",
+          "winProb": 9.0,
+          "odds": 12.0,
+          "ev": 1.08,
+          "scores": {
+            "past": 78,
+            "course": 84,
+            "track": 69,
+            "training": 86
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "アドマイヤキングス",
+          "jockey": "Ｃデム",
+          "trainer": "友道",
+          "mark": "☆",
+          "winProb": 7.0,
+          "odds": 12.0,
+          "ev": 0.83,
+          "scores": {
+            "past": 85,
+            "course": 76,
+            "track": 81,
+            "training": 86
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ブロッサムスピアは過去走スコア83点。AI勝率12.2%・期待値1.46で最上位評価。",
+        "course": "京都芝1600mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア88点。",
+        "pedigree": "騎手 モレイ・調教師 藤岡健・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "15",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "15 - 14, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050703"
+    },
+    "sat-京都-4": {
+      "id": "sat-京都-4",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 4,
+      "name": "3歳以上障害未勝利",
+      "grade": "平場",
+      "surface": "障害",
+      "distance": 2910,
+      "condition": "良",
+      "time": "11:35",
+      "confidence": "A",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "リードアクトレス",
+          "jockey": "小野寺",
+          "trainer": "安達",
+          "mark": "◎",
+          "winProb": 22.4,
+          "odds": 12.0,
+          "ev": 2.69,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 69,
+            "training": 82
+          }
+        },
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "ローズピリオド",
+          "jockey": "江田勇",
+          "trainer": "和田雄",
+          "mark": "○",
+          "winProb": 21.4,
+          "odds": 12.0,
+          "ev": 2.56,
+          "scores": {
+            "past": 88,
+            "course": 69,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 6,
+          "num": 6,
+          "name": "クリアクォーツ",
+          "jockey": "大江圭",
+          "trainer": "的場",
+          "mark": "▲",
+          "winProb": 16.8,
+          "odds": 12.0,
+          "ev": 2.02,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 69,
+            "training": 81
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ラトラース",
+          "jockey": "小牧加",
+          "trainer": "中内田",
+          "mark": "△",
+          "winProb": 14.0,
+          "odds": 12.0,
+          "ev": 1.68,
+          "scores": {
+            "past": 90,
+            "course": 69,
+            "track": 58,
+            "training": 78
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "アニージョ",
+          "jockey": "森一",
+          "trainer": "吉田",
+          "mark": "☆",
+          "winProb": 11.0,
+          "odds": 12.0,
+          "ev": 1.31,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 69,
+            "training": 79
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎リードアクトレスは過去走スコア98点。AI勝率22.4%・期待値2.69で最上位評価。",
+        "course": "京都障害2910mにおけるコース適性スコア69点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 小野寺・調教師 安達・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "5",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "5 - 3, 6",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050704"
+    },
+    "sat-京都-5": {
+      "id": "sat-京都-5",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 5,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "12:25",
+      "confidence": "C",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "ゲッパクフウセイ",
+          "jockey": "国分恭",
+          "trainer": "加藤公",
+          "mark": "◎",
+          "winProb": 8.7,
+          "odds": 12.0,
+          "ev": 1.04,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "マーゴットフロイデ",
+          "jockey": "松若",
+          "trainer": "今野",
+          "mark": "○",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 5,
+          "name": "ドウケシ",
+          "jockey": "長岡",
+          "trainer": "清水久",
+          "mark": "▲",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "ブレイズベイ",
+          "jockey": "鮫島駿",
+          "trainer": "長谷川",
+          "mark": "△",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "ケンシオン",
+          "jockey": "斎藤",
+          "trainer": "加藤公",
+          "mark": "☆",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.98,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ゲッパクフウセイは過去走スコア68点。AI勝率8.7%・期待値1.04で最上位評価。",
+        "course": "京都芝1600mにおけるコース適性スコア70点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 国分恭・調教師 加藤公・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 4, 5",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050705"
+    },
+    "sat-京都-6": {
+      "id": "sat-京都-6",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 6,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "稍重",
+      "time": "12:55",
+      "confidence": "C",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "サントクロワ",
+          "jockey": "松山",
+          "trainer": "藤原",
+          "mark": "◎",
+          "winProb": 7.7,
+          "odds": 12.0,
+          "ev": 0.92,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 7,
+          "name": "メイクドラマ",
+          "jockey": "田口",
+          "trainer": "牧浦",
+          "mark": "○",
+          "winProb": 7.6,
+          "odds": 12.0,
+          "ev": 0.91,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "エールドカナロア",
+          "jockey": "池添",
+          "trainer": "上村",
+          "mark": "▲",
+          "winProb": 7.2,
+          "odds": 12.0,
+          "ev": 0.86,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "ナムラクロエ",
+          "jockey": "柴田裕",
+          "trainer": "中竹",
+          "mark": "△",
+          "winProb": 7.2,
+          "odds": 12.0,
+          "ev": 0.86,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 8,
+          "name": "リゼロン",
+          "jockey": "田山",
+          "trainer": "小椋",
+          "mark": "☆",
+          "winProb": 7.0,
+          "odds": 12.0,
+          "ev": 0.84,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎サントクロワは過去走スコア68点。AI勝率7.7%・期待値0.92で最上位評価。",
+        "course": "京都ダート1400mにおけるコース適性スコア70点。",
+        "track": "馬場状態「稍重」での適性スコア69点。",
+        "pedigree": "騎手 松山・調教師 藤原・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 7, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050706"
+    },
+    "sat-京都-7": {
+      "id": "sat-京都-7",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 7,
+      "name": "3歳以上1勝クラス",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1800,
+      "condition": "良",
+      "time": "13:25",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "スノースケープ",
+          "jockey": "川田",
+          "trainer": "中内田",
+          "mark": "◎",
+          "winProb": 12.2,
+          "odds": 12.0,
+          "ev": 1.47,
+          "scores": {
+            "past": 82,
+            "course": 88,
+            "track": 87,
+            "training": 85
+          }
+        },
+        {
+          "waku": 7,
+          "num": 14,
+          "name": "アドマイヤシュラ",
+          "jockey": "Ｃデム",
+          "trainer": "友道",
+          "mark": "○",
+          "winProb": 10.4,
+          "odds": 12.0,
+          "ev": 1.25,
+          "scores": {
+            "past": 75,
+            "course": 79,
+            "track": 77,
+            "training": 84
+          }
+        },
+        {
+          "waku": 1,
+          "num": 2,
+          "name": "コスモフィレンツェ",
+          "jockey": "幸",
+          "trainer": "北出",
+          "mark": "▲",
+          "winProb": 9.6,
+          "odds": 12.0,
+          "ev": 1.15,
+          "scores": {
+            "past": 77,
+            "course": 84,
+            "track": 91,
+            "training": 84
+          }
+        },
+        {
+          "waku": 4,
+          "num": 8,
+          "name": "アイスヴィレッジ",
+          "jockey": "鮫島駿",
+          "trainer": "高橋康",
+          "mark": "△",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.99,
+          "scores": {
+            "past": 63,
+            "course": 76,
+            "track": 77,
+            "training": 82
+          }
+        },
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "ニシノマルガリート",
+          "jockey": "小林美",
+          "trainer": "鈴木伸",
+          "mark": "☆",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.98,
+          "scores": {
+            "past": 80,
+            "course": 76,
+            "track": 82,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎スノースケープは過去走スコア82点。AI勝率12.2%・期待値1.47で最上位評価。",
+        "course": "京都芝1800mにおけるコース適性スコア88点。",
+        "track": "馬場状態「良」での適性スコア87点。",
+        "pedigree": "騎手 川田・調教師 中内田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "4",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "4 - 14, 2",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050707"
+    },
+    "sat-京都-8": {
+      "id": "sat-京都-8",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 8,
+      "name": "3歳以上2勝クラス",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1200,
+      "condition": "稍重",
+      "time": "13:55",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 7,
+          "name": "ロードヴィゴラス",
+          "jockey": "和田陽",
+          "trainer": "四位",
+          "mark": "◎",
+          "winProb": 13.1,
+          "odds": 12.0,
+          "ev": 1.57,
+          "scores": {
+            "past": 82,
+            "course": 76,
+            "track": 74,
+            "training": 83
+          }
+        },
+        {
+          "waku": 7,
+          "num": 12,
+          "name": "モンサンゴールデン",
+          "jockey": "北村友",
+          "trainer": "中竹",
+          "mark": "○",
+          "winProb": 12.8,
+          "odds": 12.0,
+          "ev": 1.53,
+          "scores": {
+            "past": 89,
+            "course": 84,
+            "track": 64,
+            "training": 82
+          }
+        },
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "オプティモ",
+          "jockey": "松山",
+          "trainer": "緒方",
+          "mark": "▲",
+          "winProb": 11.7,
+          "odds": 12.0,
+          "ev": 1.41,
+          "scores": {
+            "past": 81,
+            "course": 76,
+            "track": 81,
+            "training": 84
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "レッドレベンディス",
+          "jockey": "武豊",
+          "trainer": "庄野",
+          "mark": "△",
+          "winProb": 8.3,
+          "odds": 12.0,
+          "ev": 1.0,
+          "scores": {
+            "past": 82,
+            "course": 72,
+            "track": 81,
+            "training": 84
+          }
+        },
+        {
+          "waku": 5,
+          "num": 9,
+          "name": "ダノンモンテローザ",
+          "jockey": "岩田望",
+          "trainer": "茶木",
+          "mark": "☆",
+          "winProb": 7.5,
+          "odds": 12.0,
+          "ev": 0.89,
+          "scores": {
+            "past": 79,
+            "course": 72,
+            "track": 81,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ロードヴィゴラスは過去走スコア82点。AI勝率13.1%・期待値1.57で最上位評価。",
+        "course": "京都ダート1200mにおけるコース適性スコア76点。",
+        "track": "馬場状態「稍重」での適性スコア74点。",
+        "pedigree": "騎手 和田陽・調教師 四位・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 12, 3",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050708"
+    },
+    "sat-京都-9": {
+      "id": "sat-京都-9",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 9,
+      "name": "栂尾特別",
+      "grade": "特別",
+      "surface": "ダート",
+      "distance": 1800,
+      "condition": "稍重",
+      "time": "14:31",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 8,
+          "num": 13,
+          "name": "ナイトスラッガー",
+          "jockey": "モレイ",
+          "trainer": "小手川",
+          "mark": "◎",
+          "winProb": 15.6,
+          "odds": 12.0,
+          "ev": 1.88,
+          "scores": {
+            "past": 81,
+            "course": 76,
+            "track": 61,
+            "training": 82
+          }
+        },
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "リメンバーヒム",
+          "jockey": "高杉",
+          "trainer": "浜田",
+          "mark": "○",
+          "winProb": 13.7,
+          "odds": 12.0,
+          "ev": 1.64,
+          "scores": {
+            "past": 79,
+            "course": 74,
+            "track": 74,
+            "training": 83
+          }
+        },
+        {
+          "waku": 7,
+          "num": 11,
+          "name": "アートレスマインド",
+          "jockey": "Ｃデム",
+          "trainer": "坂口",
+          "mark": "▲",
+          "winProb": 13.4,
+          "odds": 12.0,
+          "ev": 1.61,
+          "scores": {
+            "past": 76,
+            "course": 79,
+            "track": 69,
+            "training": 84
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ロイスター",
+          "jockey": "浜中",
+          "trainer": "笹田",
+          "mark": "△",
+          "winProb": 10.0,
+          "odds": 12.0,
+          "ev": 1.21,
+          "scores": {
+            "past": 73,
+            "course": 79,
+            "track": 64,
+            "training": 83
+          }
+        },
+        {
+          "waku": 8,
+          "num": 12,
+          "name": "レッドイステル",
+          "jockey": "鮫島駿",
+          "trainer": "宮地",
+          "mark": "☆",
+          "winProb": 9.4,
+          "odds": 12.0,
+          "ev": 1.13,
+          "scores": {
+            "past": 75,
+            "course": 76,
+            "track": 81,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ナイトスラッガーは過去走スコア81点。AI勝率15.6%・期待値1.88で最上位評価。",
+        "course": "京都ダート1800mにおけるコース適性スコア76点。",
+        "track": "馬場状態「稍重」での適性スコア61点。",
+        "pedigree": "騎手 モレイ・調教師 小手川・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "13",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "13 - 7, 11",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050709"
+    },
+    "sat-京都-10": {
+      "id": "sat-京都-10",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 10,
+      "name": "東山S",
+      "grade": "特別",
+      "surface": "芝",
+      "distance": 1400,
+      "condition": "良",
+      "time": "15:05",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 8,
+          "num": 15,
+          "name": "アンダースコア",
+          "jockey": "田口",
+          "trainer": "庄野",
+          "mark": "◎",
+          "winProb": 20.7,
+          "odds": 12.0,
+          "ev": 2.48,
+          "scores": {
+            "past": 87,
+            "course": 88,
+            "track": 93,
+            "training": 86
+          }
+        },
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "サンタンカ",
+          "jockey": "武豊",
+          "trainer": "千田",
+          "mark": "○",
+          "winProb": 19.0,
+          "odds": 12.0,
+          "ev": 2.28,
+          "scores": {
+            "past": 82,
+            "course": 92,
+            "track": 77,
+            "training": 83
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "マッシャーブルム",
+          "jockey": "鮫島良",
+          "trainer": "河嶋",
+          "mark": "▲",
+          "winProb": 7.2,
+          "odds": 12.0,
+          "ev": 0.87,
+          "scores": {
+            "past": 55,
+            "course": 76,
+            "track": 57,
+            "training": 77
+          }
+        },
+        {
+          "waku": 5,
+          "num": 8,
+          "name": "フライングブレード",
+          "jockey": "浜中",
+          "trainer": "飯田",
+          "mark": "△",
+          "winProb": 6.0,
+          "odds": 12.0,
+          "ev": 0.72,
+          "scores": {
+            "past": 71,
+            "course": 70,
+            "track": 58,
+            "training": 78
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "シャイフ",
+          "jockey": "Ｃデム",
+          "trainer": "安田",
+          "mark": "☆",
+          "winProb": 4.9,
+          "odds": 12.0,
+          "ev": 0.59,
+          "scores": {
+            "past": 70,
+            "course": 76,
+            "track": 77,
+            "training": 79
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アンダースコアは過去走スコア87点。AI勝率20.7%・期待値2.48で最上位評価。",
+        "course": "京都芝1400mにおけるコース適性スコア88点。",
+        "track": "馬場状態「良」での適性スコア93点。",
+        "pedigree": "騎手 田口・調教師 庄野・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "15",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "15 - 3, 2",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050710"
+    },
+    "sat-京都-11": {
+      "id": "sat-京都-11",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 11,
+      "name": "京都2歳S",
+      "grade": "OP",
+      "surface": "芝",
+      "distance": 2000,
+      "condition": "良",
+      "time": "15:40",
+      "confidence": "B",
+      "analysisMode": "定量モデル + 定性メモ枠",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 8,
+          "num": 10,
+          "name": "ドラゴンバルド",
+          "jockey": "モレイ",
+          "trainer": "福永",
+          "mark": "◎",
+          "winProb": 15.6,
+          "odds": 12.0,
+          "ev": 1.87,
+          "scores": {
+            "past": 87,
+            "course": 84,
+            "track": 88,
+            "training": 86
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "エトワールハマー",
+          "jockey": "武豊",
+          "trainer": "武幸",
+          "mark": "○",
+          "winProb": 15.0,
+          "odds": 12.0,
+          "ev": 1.8,
+          "scores": {
+            "past": 80,
+            "course": 84,
+            "track": 93,
+            "training": 86
+          }
+        },
+        {
+          "waku": 8,
+          "num": 11,
+          "name": "サノノキセキ",
+          "jockey": "小林美",
+          "trainer": "尾形",
+          "mark": "▲",
+          "winProb": 14.1,
+          "odds": 12.0,
+          "ev": 1.7,
+          "scores": {
+            "past": 79,
+            "course": 72,
+            "track": 97,
+            "training": 85
+          }
+        },
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "ショウナンバトレニ",
+          "jockey": "松山",
+          "trainer": "高野",
+          "mark": "△",
+          "winProb": 11.9,
+          "odds": 12.0,
+          "ev": 1.43,
+          "scores": {
+            "past": 86,
+            "course": 76,
+            "track": 88,
+            "training": 86
+          }
+        },
+        {
+          "waku": 7,
+          "num": 9,
+          "name": "ネーロノワール",
+          "jockey": "川田",
+          "trainer": "斉藤崇",
+          "mark": "☆",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 82,
+            "course": 76,
+            "track": 81,
+            "training": 87
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ドラゴンバルドは過去走スコア87点。AI勝率15.6%・期待値1.87で最上位評価。",
+        "course": "京都芝2000mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア88点。",
+        "pedigree": "騎手 モレイ・調教師 福永・種牡馬コース実績を定量モデルに反映。",
+        "news": "【重賞定性メモ】CWコースで古馬オープン馬と互角の併せ馬。2歳世代トップクラスの素質評価。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "10",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "10 - 5, 11",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050711"
+    },
+    "sat-京都-12": {
+      "id": "sat-京都-12",
+      "day": "sat",
+      "date": "2026-11-28",
+      "venue": "京都",
+      "raceNum": 12,
+      "name": "3歳以上2勝クラス",
+      "grade": "特別",
+      "surface": "芝",
+      "distance": 1200,
+      "condition": "良",
+      "time": "16:15",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "ファイツオン",
+          "jockey": "鮫島駿",
+          "trainer": "藤岡健",
+          "mark": "◎",
+          "winProb": 11.1,
+          "odds": 12.0,
+          "ev": 1.33,
+          "scores": {
+            "past": 86,
+            "course": 72,
+            "track": 74,
+            "training": 78
+          }
+        },
+        {
+          "waku": 5,
+          "num": 10,
+          "name": "ピアストイヤーズ",
+          "jockey": "小崎",
+          "trainer": "小崎",
+          "mark": "○",
+          "winProb": 10.2,
+          "odds": 12.0,
+          "ev": 1.23,
+          "scores": {
+            "past": 79,
+            "course": 76,
+            "track": 74,
+            "training": 85
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "フロムレイブン",
+          "jockey": "モレイ",
+          "trainer": "坂口",
+          "mark": "▲",
+          "winProb": 9.6,
+          "odds": 12.0,
+          "ev": 1.15,
+          "scores": {
+            "past": 83,
+            "course": 72,
+            "track": 91,
+            "training": 85
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "セイプリーズ",
+          "jockey": "古川吉",
+          "trainer": "宮",
+          "mark": "△",
+          "winProb": 9.5,
+          "odds": 12.0,
+          "ev": 1.14,
+          "scores": {
+            "past": 77,
+            "course": 76,
+            "track": 70,
+            "training": 83
+          }
+        },
+        {
+          "waku": 8,
+          "num": 16,
+          "name": "ラインピクシー",
+          "jockey": "河原田",
+          "trainer": "長谷川",
+          "mark": "☆",
+          "winProb": 7.0,
+          "odds": 12.0,
+          "ev": 0.84,
+          "scores": {
+            "past": 81,
+            "course": 72,
+            "track": 82,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ファイツオンは過去走スコア86点。AI勝率11.1%・期待値1.33で最上位評価。",
+        "course": "京都芝1200mにおけるコース適性スコア72点。",
+        "track": "馬場状態「良」での適性スコア74点。",
+        "pedigree": "騎手 鮫島駿・調教師 藤岡健・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 10, 13",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050712"
+    },
+    "sun-東京-1": {
+      "id": "sun-東京-1",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 1,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1600,
+      "condition": "良",
+      "time": "09:31",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 8,
+          "name": "ダノンアイコニック",
+          "jockey": "モレイ",
+          "trainer": "田中博",
+          "mark": "◎",
+          "winProb": 16.6,
+          "odds": 12.0,
+          "ev": 1.99,
+          "scores": {
+            "past": 83,
+            "course": 80,
+            "track": 69,
+            "training": 86
+          }
+        },
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "シュートザワークス",
+          "jockey": "横山武",
+          "trainer": "千葉",
+          "mark": "○",
+          "winProb": 14.8,
+          "odds": 12.0,
+          "ev": 1.78,
+          "scores": {
+            "past": 93,
+            "course": 72,
+            "track": 88,
+            "training": 85
+          }
+        },
+        {
+          "waku": 8,
+          "num": 16,
+          "name": "アイファーエリース",
+          "jockey": "松岡",
+          "trainer": "蛯名利",
+          "mark": "▲",
+          "winProb": 7.5,
+          "odds": 12.0,
+          "ev": 0.9,
+          "scores": {
+            "past": 75,
+            "course": 70,
+            "track": 64,
+            "training": 82
+          }
+        },
+        {
+          "waku": 1,
+          "num": 2,
+          "name": "フェスティヴガッツ",
+          "jockey": "丹内",
+          "trainer": "清水英",
+          "mark": "△",
+          "winProb": 7.2,
+          "odds": 12.0,
+          "ev": 0.86,
+          "scores": {
+            "past": 71,
+            "course": 72,
+            "track": 64,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 15,
+          "name": "コペルニクス",
+          "jockey": "佐藤",
+          "trainer": "相沢",
+          "mark": "☆",
+          "winProb": 6.9,
+          "odds": 12.0,
+          "ev": 0.83,
+          "scores": {
+            "past": 70,
+            "course": 69,
+            "track": 61,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ダノンアイコニックは過去走スコア83点。AI勝率16.6%・期待値1.99で最上位評価。",
+        "course": "東京ダート1600mにおけるコース適性スコア80点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 モレイ・調教師 田中博・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "8",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "8 - 5, 16",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050801"
+    },
+    "sun-東京-2": {
+      "id": "sun-東京-2",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 2,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "09:55",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 6,
+          "name": "アルモワール",
+          "jockey": "マーカ",
+          "trainer": "森一",
+          "mark": "◎",
+          "winProb": 13.9,
+          "odds": 12.0,
+          "ev": 1.67,
+          "scores": {
+            "past": 84,
+            "course": 80,
+            "track": 81,
+            "training": 85
+          }
+        },
+        {
+          "waku": 5,
+          "num": 8,
+          "name": "シネファイル",
+          "jockey": "モレイ",
+          "trainer": "斎藤誠",
+          "mark": "○",
+          "winProb": 13.8,
+          "odds": 12.0,
+          "ev": 1.65,
+          "scores": {
+            "past": 81,
+            "course": 80,
+            "track": 81,
+            "training": 85
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ブラスオルケスター",
+          "jockey": "ルメー",
+          "trainer": "木村",
+          "mark": "▲",
+          "winProb": 10.8,
+          "odds": 12.0,
+          "ev": 1.3,
+          "scores": {
+            "past": 86,
+            "course": 84,
+            "track": 81,
+            "training": 86
+          }
+        },
+        {
+          "waku": 3,
+          "num": 4,
+          "name": "ペイヴザウェイ",
+          "jockey": "プーシ",
+          "trainer": "蛯名正",
+          "mark": "△",
+          "winProb": 10.1,
+          "odds": 12.0,
+          "ev": 1.22,
+          "scores": {
+            "past": 81,
+            "course": 72,
+            "track": 64,
+            "training": 83
+          }
+        },
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "ラフエルガ",
+          "jockey": "岩田望",
+          "trainer": "鈴木伸",
+          "mark": "☆",
+          "winProb": 9.3,
+          "odds": 12.0,
+          "ev": 1.11,
+          "scores": {
+            "past": 63,
+            "course": 72,
+            "track": 74,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アルモワールは過去走スコア84点。AI勝率13.9%・期待値1.67で最上位評価。",
+        "course": "東京芝1600mにおけるコース適性スコア80点。",
+        "track": "馬場状態「良」での適性スコア81点。",
+        "pedigree": "騎手 マーカ・調教師 森一・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 8, 1",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050802"
+    },
+    "sun-東京-3": {
+      "id": "sun-東京-3",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 3,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "良",
+      "time": "10:25",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ネバースリープ",
+          "jockey": "戸崎圭",
+          "trainer": "斎藤誠",
+          "mark": "◎",
+          "winProb": 17.2,
+          "odds": 12.0,
+          "ev": 2.07,
+          "scores": {
+            "past": 83,
+            "course": 82,
+            "track": 69,
+            "training": 85
+          }
+        },
+        {
+          "waku": 6,
+          "num": 9,
+          "name": "セイリュウ",
+          "jockey": "佐藤",
+          "trainer": "高木",
+          "mark": "○",
+          "winProb": 13.7,
+          "odds": 12.0,
+          "ev": 1.65,
+          "scores": {
+            "past": 78,
+            "course": 82,
+            "track": 70,
+            "training": 82
+          }
+        },
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "コナパームス",
+          "jockey": "ルメー",
+          "trainer": "森一",
+          "mark": "▲",
+          "winProb": 12.9,
+          "odds": 12.0,
+          "ev": 1.55,
+          "scores": {
+            "past": 87,
+            "course": 84,
+            "track": 74,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 12,
+          "name": "エコロガルディア",
+          "jockey": "丹内",
+          "trainer": "岩戸",
+          "mark": "△",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.98,
+          "scores": {
+            "past": 80,
+            "course": 72,
+            "track": 64,
+            "training": 84
+          }
+        },
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "ナムラアラバイ",
+          "jockey": "丸田",
+          "trainer": "武市",
+          "mark": "☆",
+          "winProb": 7.6,
+          "odds": 12.0,
+          "ev": 0.92,
+          "scores": {
+            "past": 71,
+            "course": 79,
+            "track": 70,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ネバースリープは過去走スコア83点。AI勝率17.2%・期待値2.07で最上位評価。",
+        "course": "東京ダート1400mにおけるコース適性スコア82点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 戸崎圭・調教師 斎藤誠・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "4",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "4 - 9, 8",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050803"
+    },
+    "sun-東京-4": {
+      "id": "sun-東京-4",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 4,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1400,
+      "condition": "良",
+      "time": "10:55",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "ダンシングアワー",
+          "jockey": "マーカ",
+          "trainer": "室井",
+          "mark": "◎",
+          "winProb": 9.9,
+          "odds": 12.0,
+          "ev": 1.19,
+          "scores": {
+            "past": 76,
+            "course": 85,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 1,
+          "num": 2,
+          "name": "ダブルスプリング",
+          "jockey": "プーシ",
+          "trainer": "柄崎",
+          "mark": "○",
+          "winProb": 9.8,
+          "odds": 12.0,
+          "ev": 1.18,
+          "scores": {
+            "past": 79,
+            "course": 84,
+            "track": 81,
+            "training": 85
+          }
+        },
+        {
+          "waku": 8,
+          "num": 18,
+          "name": "ピニドローマ",
+          "jockey": "ルメー",
+          "trainer": "手塚久",
+          "mark": "▲",
+          "winProb": 7.8,
+          "odds": 12.0,
+          "ev": 0.94,
+          "scores": {
+            "past": 68,
+            "course": 74,
+            "track": 69,
+            "training": 84
+          }
+        },
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "ユリア",
+          "jockey": "荻野極",
+          "trainer": "久保田",
+          "mark": "△",
+          "winProb": 7.6,
+          "odds": 12.0,
+          "ev": 0.92,
+          "scores": {
+            "past": 72,
+            "course": 88,
+            "track": 74,
+            "training": 83
+          }
+        },
+        {
+          "waku": 5,
+          "num": 9,
+          "name": "インワンズブラッド",
+          "jockey": "坂井",
+          "trainer": "矢作",
+          "mark": "☆",
+          "winProb": 7.6,
+          "odds": 12.0,
+          "ev": 0.91,
+          "scores": {
+            "past": 83,
+            "course": 84,
+            "track": 81,
+            "training": 86
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ダンシングアワーは過去走スコア76点。AI勝率9.9%・期待値1.19で最上位評価。",
+        "course": "東京芝1400mにおけるコース適性スコア85点。",
+        "track": "馬場状態「良」での適性スコア82点。",
+        "pedigree": "騎手 マーカ・調教師 室井・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 2, 18",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050804"
+    },
+    "sun-東京-5": {
+      "id": "sun-東京-5",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 5,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1600,
+      "condition": "良",
+      "time": "11:25",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 6,
+          "num": 7,
+          "name": "ウィアレギア",
+          "jockey": "原",
+          "trainer": "矢野",
+          "mark": "◎",
+          "winProb": 10.3,
+          "odds": 12.0,
+          "ev": 1.23,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 6,
+          "name": "ダーラヘスト",
+          "jockey": "菊沢",
+          "trainer": "古賀慎",
+          "mark": "○",
+          "winProb": 10.1,
+          "odds": 12.0,
+          "ev": 1.21,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ニシノサキガケ",
+          "jockey": "高杉",
+          "trainer": "武市",
+          "mark": "▲",
+          "winProb": 9.9,
+          "odds": 12.0,
+          "ev": 1.19,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 7,
+          "num": 8,
+          "name": "クラウドレススカイ",
+          "jockey": "Ｃデム",
+          "trainer": "武英",
+          "mark": "△",
+          "winProb": 9.5,
+          "odds": 12.0,
+          "ev": 1.14,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "タイセイルーセント",
+          "jockey": "ムーア",
+          "trainer": "森一",
+          "mark": "☆",
+          "winProb": 9.4,
+          "odds": 12.0,
+          "ev": 1.13,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ウィアレギアは過去走スコア68点。AI勝率10.3%・期待値1.23で最上位評価。",
+        "course": "東京ダート1600mにおけるコース適性スコア70点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 原・調教師 矢野・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 6, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050805"
+    },
+    "sun-東京-6": {
+      "id": "sun-東京-6",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 6,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "12:15",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 6,
+          "num": 7,
+          "name": "ヴェントディーオ",
+          "jockey": "バルザ",
+          "trainer": "稲垣",
+          "mark": "◎",
+          "winProb": 10.2,
+          "odds": 12.0,
+          "ev": 1.23,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 6,
+          "name": "マーズウェーブ",
+          "jockey": "プーシ",
+          "trainer": "辻",
+          "mark": "○",
+          "winProb": 10.1,
+          "odds": 12.0,
+          "ev": 1.21,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ガガインフェルノ",
+          "jockey": "武豊",
+          "trainer": "村田",
+          "mark": "▲",
+          "winProb": 9.9,
+          "odds": 12.0,
+          "ev": 1.19,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 7,
+          "num": 8,
+          "name": "サーモダイナミクス",
+          "jockey": "丹内",
+          "trainer": "小笠",
+          "mark": "△",
+          "winProb": 9.5,
+          "odds": 12.0,
+          "ev": 1.14,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "リアライズプリマ",
+          "jockey": "マーカ",
+          "trainer": "手塚久",
+          "mark": "☆",
+          "winProb": 9.4,
+          "odds": 12.0,
+          "ev": 1.13,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ヴェントディーオは過去走スコア68点。AI勝率10.2%・期待値1.23で最上位評価。",
+        "course": "東京芝1600mにおけるコース適性スコア70点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 バルザ・調教師 稲垣・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 6, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050806"
+    },
+    "sun-東京-7": {
+      "id": "sun-東京-7",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 7,
+      "name": "3歳以上1勝クラス",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "良",
+      "time": "12:45",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "オーシャンステラ",
+          "jockey": "横山武",
+          "trainer": "菊沢",
+          "mark": "◎",
+          "winProb": 12.3,
+          "odds": 12.0,
+          "ev": 1.47,
+          "scores": {
+            "past": 82,
+            "course": 79,
+            "track": 70,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 15,
+          "name": "レヴェランジェ",
+          "jockey": "津村",
+          "trainer": "鈴木慎",
+          "mark": "○",
+          "winProb": 12.0,
+          "odds": 12.0,
+          "ev": 1.44,
+          "scores": {
+            "past": 95,
+            "course": 76,
+            "track": 87,
+            "training": 85
+          }
+        },
+        {
+          "waku": 5,
+          "num": 10,
+          "name": "タイセイフレッサ",
+          "jockey": "戸崎圭",
+          "trainer": "斎藤誠",
+          "mark": "▲",
+          "winProb": 11.1,
+          "odds": 12.0,
+          "ev": 1.34,
+          "scores": {
+            "past": 88,
+            "course": 84,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 6,
+          "num": 11,
+          "name": "マーガレットクレア",
+          "jockey": "武豊",
+          "trainer": "黒岩",
+          "mark": "△",
+          "winProb": 8.7,
+          "odds": 12.0,
+          "ev": 1.04,
+          "scores": {
+            "past": 82,
+            "course": 81,
+            "track": 77,
+            "training": 83
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "アリアス",
+          "jockey": "三浦",
+          "trainer": "高柳瑞",
+          "mark": "☆",
+          "winProb": 8.4,
+          "odds": 12.0,
+          "ev": 1.01,
+          "scores": {
+            "past": 85,
+            "course": 76,
+            "track": 70,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎オーシャンステラは過去走スコア82点。AI勝率12.3%・期待値1.47で最上位評価。",
+        "course": "東京ダート1400mにおけるコース適性スコア79点。",
+        "track": "馬場状態「良」での適性スコア70点。",
+        "pedigree": "騎手 横山武・調教師 菊沢・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 15, 10",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050807"
+    },
+    "sun-東京-8": {
+      "id": "sun-東京-8",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 8,
+      "name": "オリエンタル賞",
+      "grade": "特別",
+      "surface": "芝",
+      "distance": 2000,
+      "condition": "良",
+      "time": "13:15",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 7,
+          "num": 11,
+          "name": "ラヴェニュー",
+          "jockey": "戸崎圭",
+          "trainer": "友道",
+          "mark": "◎",
+          "winProb": 20.9,
+          "odds": 12.0,
+          "ev": 2.51,
+          "scores": {
+            "past": 85,
+            "course": 81,
+            "track": 77,
+            "training": 85
+          }
+        },
+        {
+          "waku": 6,
+          "num": 9,
+          "name": "サラコスティ",
+          "jockey": "Ｃデム",
+          "trainer": "池添",
+          "mark": "○",
+          "winProb": 13.5,
+          "odds": 12.0,
+          "ev": 1.62,
+          "scores": {
+            "past": 85,
+            "course": 84,
+            "track": 91,
+            "training": 85
+          }
+        },
+        {
+          "waku": 7,
+          "num": 10,
+          "name": "コンフォルツァ",
+          "jockey": "スミヨ",
+          "trainer": "松永幹",
+          "mark": "▲",
+          "winProb": 10.7,
+          "odds": 12.0,
+          "ev": 1.28,
+          "scores": {
+            "past": 79,
+            "course": 84,
+            "track": 93,
+            "training": 84
+          }
+        },
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "アローメタル",
+          "jockey": "ルメー",
+          "trainer": "木村",
+          "mark": "△",
+          "winProb": 8.4,
+          "odds": 12.0,
+          "ev": 1.01,
+          "scores": {
+            "past": 82,
+            "course": 92,
+            "track": 87,
+            "training": 85
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "アナザーフェイス",
+          "jockey": "荻野極",
+          "trainer": "鹿戸",
+          "mark": "☆",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.99,
+          "scores": {
+            "past": 80,
+            "course": 70,
+            "track": 82,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ラヴェニューは過去走スコア85点。AI勝率20.9%・期待値2.51で最上位評価。",
+        "course": "東京芝2000mにおけるコース適性スコア81点。",
+        "track": "馬場状態「良」での適性スコア77点。",
+        "pedigree": "騎手 戸崎圭・調教師 友道・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "11",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "11 - 9, 10",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050808"
+    },
+    "sun-東京-9": {
+      "id": "sun-東京-9",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 9,
+      "name": "カトレアS",
+      "grade": "OP",
+      "surface": "ダート",
+      "distance": 1600,
+      "condition": "良",
+      "time": "13:50",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "サトノヘラクレス",
+          "jockey": "ムーア",
+          "trainer": "堀",
+          "mark": "◎",
+          "winProb": 13.5,
+          "odds": 12.0,
+          "ev": 1.62,
+          "scores": {
+            "past": 89,
+            "course": 79,
+            "track": 69,
+            "training": 87
+          }
+        },
+        {
+          "waku": 4,
+          "num": 8,
+          "name": "ウィンターブリーズ",
+          "jockey": "ルメー",
+          "trainer": "田中博",
+          "mark": "○",
+          "winProb": 9.7,
+          "odds": 12.0,
+          "ev": 1.17,
+          "scores": {
+            "past": 89,
+            "course": 84,
+            "track": 88,
+            "training": 86
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "アメリカンフレンズ",
+          "jockey": "津村",
+          "trainer": "藤岡健",
+          "mark": "▲",
+          "winProb": 9.3,
+          "odds": 12.0,
+          "ev": 1.12,
+          "scores": {
+            "past": 82,
+            "course": 80,
+            "track": 69,
+            "training": 87
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "エコロヴォルグ",
+          "jockey": "戸崎圭",
+          "trainer": "森秀",
+          "mark": "△",
+          "winProb": 8.3,
+          "odds": 12.0,
+          "ev": 0.99,
+          "scores": {
+            "past": 84,
+            "course": 85,
+            "track": 81,
+            "training": 86
+          }
+        },
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "ロードアマデウス",
+          "jockey": "横山和",
+          "trainer": "嘉藤",
+          "mark": "☆",
+          "winProb": 7.9,
+          "odds": 12.0,
+          "ev": 0.95,
+          "scores": {
+            "past": 84,
+            "course": 84,
+            "track": 81,
+            "training": 87
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎サトノヘラクレスは過去走スコア89点。AI勝率13.5%・期待値1.62で最上位評価。",
+        "course": "東京ダート1600mにおけるコース適性スコア79点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 ムーア・調教師 堀・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 8, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050809"
+    },
+    "sun-東京-10": {
+      "id": "sun-東京-10",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 10,
+      "name": "アプローズ賞",
+      "grade": "特別",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "良",
+      "time": "14:30",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "アルカディアカフェ",
+          "jockey": "ムーア",
+          "trainer": "堀",
+          "mark": "◎",
+          "winProb": 15.6,
+          "odds": 12.0,
+          "ev": 1.87,
+          "scores": {
+            "past": 78,
+            "course": 87,
+            "track": 82,
+            "training": 85
+          }
+        },
+        {
+          "waku": 8,
+          "num": 15,
+          "name": "ゴーゴーパンチ",
+          "jockey": "横山和",
+          "trainer": "天間",
+          "mark": "○",
+          "winProb": 9.9,
+          "odds": 12.0,
+          "ev": 1.19,
+          "scores": {
+            "past": 81,
+            "course": 88,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 5,
+          "num": 10,
+          "name": "ベアアッコチャン",
+          "jockey": "横山武",
+          "trainer": "杉浦",
+          "mark": "▲",
+          "winProb": 9.7,
+          "odds": 12.0,
+          "ev": 1.16,
+          "scores": {
+            "past": 80,
+            "course": 84,
+            "track": 70,
+            "training": 82
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "エムティエスターテ",
+          "jockey": "大野",
+          "trainer": "矢野",
+          "mark": "△",
+          "winProb": 9.4,
+          "odds": 12.0,
+          "ev": 1.12,
+          "scores": {
+            "past": 80,
+            "course": 78,
+            "track": 67,
+            "training": 82
+          }
+        },
+        {
+          "waku": 8,
+          "num": 16,
+          "name": "アバレリュウ",
+          "jockey": "野中",
+          "trainer": "鈴木慎",
+          "mark": "☆",
+          "winProb": 8.4,
+          "odds": 12.0,
+          "ev": 1.0,
+          "scores": {
+            "past": 73,
+            "course": 84,
+            "track": 88,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アルカディアカフェは過去走スコア78点。AI勝率15.6%・期待値1.87で最上位評価。",
+        "course": "東京ダート1400mにおけるコース適性スコア87点。",
+        "track": "馬場状態「良」での適性スコア82点。",
+        "pedigree": "騎手 ムーア・調教師 堀・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "4",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "4 - 15, 10",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050810"
+    },
+    "sun-東京-11": {
+      "id": "sun-東京-11",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 11,
+      "name": "ウェルカムS",
+      "grade": "特別",
+      "surface": "芝",
+      "distance": 2000,
+      "condition": "良",
+      "time": "15:01",
+      "confidence": "B",
+      "analysisMode": "定量モデル + 定性メモ枠",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 8,
+          "num": 13,
+          "name": "アスクコモンタレヴ",
+          "jockey": "武豊",
+          "trainer": "梅田",
+          "mark": "◎",
+          "winProb": 15.8,
+          "odds": 12.0,
+          "ev": 1.9,
+          "scores": {
+            "past": 84,
+            "course": 76,
+            "track": 93,
+            "training": 86
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "カリーニョ",
+          "jockey": "ビュイ",
+          "trainer": "杉山晴",
+          "mark": "○",
+          "winProb": 12.7,
+          "odds": 12.0,
+          "ev": 1.52,
+          "scores": {
+            "past": 81,
+            "course": 84,
+            "track": 93,
+            "training": 85
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "ゴーラッキー",
+          "jockey": "ルメー",
+          "trainer": "黒岩",
+          "mark": "▲",
+          "winProb": 12.2,
+          "odds": 12.0,
+          "ev": 1.46,
+          "scores": {
+            "past": 82,
+            "course": 88,
+            "track": 77,
+            "training": 85
+          }
+        },
+        {
+          "waku": 6,
+          "num": 9,
+          "name": "カニキュル",
+          "jockey": "モレイ",
+          "trainer": "菊沢",
+          "mark": "△",
+          "winProb": 9.9,
+          "odds": 12.0,
+          "ev": 1.19,
+          "scores": {
+            "past": 84,
+            "course": 80,
+            "track": 91,
+            "training": 84
+          }
+        },
+        {
+          "waku": 4,
+          "num": 5,
+          "name": "オストラヴァ",
+          "jockey": "津村",
+          "trainer": "林",
+          "mark": "☆",
+          "winProb": 9.0,
+          "odds": 12.0,
+          "ev": 1.08,
+          "scores": {
+            "past": 80,
+            "course": 79,
+            "track": 87,
+            "training": 85
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アスクコモンタレヴは過去走スコア84点。AI勝率15.8%・期待値1.90で最上位評価。",
+        "course": "東京芝2000mにおけるコース適性スコア76点。",
+        "track": "馬場状態「良」での適性スコア93点。",
+        "pedigree": "騎手 武豊・調教師 梅田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【重賞定性メモ】最終追い切りは南Wコースでラスト1F 11.1秒と抜群の伸び。良馬場の高速決着なら定量評価どおり軸不動。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "13",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "13 - 4, 6",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050811"
+    },
+    "sun-東京-12": {
+      "id": "sun-東京-12",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "東京",
+      "raceNum": 12,
+      "name": "ジャパンC",
+      "grade": "OP",
+      "surface": "芝",
+      "distance": 2400,
+      "condition": "良",
+      "time": "15:40",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 8,
+          "num": 16,
+          "name": "ダノンデサイル",
+          "jockey": "戸崎圭",
+          "trainer": "安田",
+          "mark": "◎",
+          "winProb": 19.6,
+          "odds": 12.0,
+          "ev": 2.35,
+          "scores": {
+            "past": 82,
+            "course": 82,
+            "track": 93,
+            "training": 85
+          }
+        },
+        {
+          "waku": 4,
+          "num": 7,
+          "name": "ファイアンクランツ",
+          "jockey": "モレイ",
+          "trainer": "堀",
+          "mark": "○",
+          "winProb": 11.5,
+          "odds": 12.0,
+          "ev": 1.38,
+          "scores": {
+            "past": 76,
+            "course": 82,
+            "track": 77,
+            "training": 82
+          }
+        },
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "シェイクユアハート",
+          "jockey": "古川吉",
+          "trainer": "宮",
+          "mark": "▲",
+          "winProb": 8.3,
+          "odds": 12.0,
+          "ev": 0.99,
+          "scores": {
+            "past": 77,
+            "course": 69,
+            "track": 77,
+            "training": 82
+          }
+        },
+        {
+          "waku": 2,
+          "num": 4,
+          "name": "クロワデュノール",
+          "jockey": "Ｃデム",
+          "trainer": "斉藤崇",
+          "mark": "△",
+          "winProb": 7.0,
+          "odds": 12.0,
+          "ev": 0.84,
+          "scores": {
+            "past": 81,
+            "course": 69,
+            "track": 82,
+            "training": 86
+          }
+        },
+        {
+          "waku": 7,
+          "num": 15,
+          "name": "エキサイトバイオ",
+          "jockey": "荻野極",
+          "trainer": "今野",
+          "mark": "☆",
+          "winProb": 6.7,
+          "odds": 12.0,
+          "ev": 0.8,
+          "scores": {
+            "past": 76,
+            "course": 74,
+            "track": 74,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ダノンデサイルは過去走スコア82点。AI勝率19.6%・期待値2.35で最上位評価。",
+        "course": "東京芝2400mにおけるコース適性スコア82点。",
+        "track": "馬場状態「良」での適性スコア93点。",
+        "pedigree": "騎手 戸崎圭・調教師 安田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "16",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "16 - 7, 5",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202605050812"
+    },
+    "sun-京都-1": {
+      "id": "sun-京都-1",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 1,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1800,
+      "condition": "良",
+      "time": "09:40",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "ハイウェイワン",
+          "jockey": "川田",
+          "trainer": "高柳大",
+          "mark": "◎",
+          "winProb": 15.7,
+          "odds": 12.0,
+          "ev": 1.89,
+          "scores": {
+            "past": 63,
+            "course": 84,
+            "track": 74,
+            "training": 84
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "ハレムスビ",
+          "jockey": "今村",
+          "trainer": "寺島",
+          "mark": "○",
+          "winProb": 14.6,
+          "odds": 12.0,
+          "ev": 1.75,
+          "scores": {
+            "past": 68,
+            "course": 84,
+            "track": 64,
+            "training": 85
+          }
+        },
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "リアルメッセージ",
+          "jockey": "吉村",
+          "trainer": "小林",
+          "mark": "▲",
+          "winProb": 10.3,
+          "odds": 12.0,
+          "ev": 1.24,
+          "scores": {
+            "past": 73,
+            "course": 65,
+            "track": 58,
+            "training": 82
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "ギニー",
+          "jockey": "国分優",
+          "trainer": "井上",
+          "mark": "△",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.09,
+          "scores": {
+            "past": 61,
+            "course": 70,
+            "track": 61,
+            "training": 81
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ヴィクトマインド",
+          "jockey": "松山",
+          "trainer": "茶木",
+          "mark": "☆",
+          "winProb": 8.9,
+          "odds": 12.0,
+          "ev": 1.07,
+          "scores": {
+            "past": 67,
+            "course": 72,
+            "track": 64,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ハイウェイワンは過去走スコア63点。AI勝率15.7%・期待値1.89で最上位評価。",
+        "course": "京都ダート1800mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア74点。",
+        "pedigree": "騎手 川田・調教師 高柳大・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "8",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "8 - 6, 3",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050801"
+    },
+    "sun-京都-2": {
+      "id": "sun-京都-2",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 2,
+      "name": "2歳未勝利",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1800,
+      "condition": "良",
+      "time": "10:10",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "エイシンジュゲム",
+          "jockey": "北村友",
+          "trainer": "藤原",
+          "mark": "◎",
+          "winProb": 20.6,
+          "odds": 12.0,
+          "ev": 2.47,
+          "scores": {
+            "past": 86,
+            "course": 84,
+            "track": 81,
+            "training": 86
+          }
+        },
+        {
+          "waku": 6,
+          "num": 6,
+          "name": "ケーリュケイオン",
+          "jockey": "松山",
+          "trainer": "前川",
+          "mark": "○",
+          "winProb": 15.7,
+          "odds": 12.0,
+          "ev": 1.88,
+          "scores": {
+            "past": 62,
+            "course": 76,
+            "track": 69,
+            "training": 85
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "サウンドファイト",
+          "jockey": "田山",
+          "trainer": "安達",
+          "mark": "▲",
+          "winProb": 13.3,
+          "odds": 12.0,
+          "ev": 1.6,
+          "scores": {
+            "past": 79,
+            "course": 84,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 7,
+          "num": 8,
+          "name": "アルフレッド",
+          "jockey": "松若",
+          "trainer": "牧田",
+          "mark": "△",
+          "winProb": 11.1,
+          "odds": 12.0,
+          "ev": 1.33,
+          "scores": {
+            "past": 76,
+            "course": 72,
+            "track": 64,
+            "training": 83
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "エスヴェドラ",
+          "jockey": "田口",
+          "trainer": "吉村",
+          "mark": "☆",
+          "winProb": 9.5,
+          "odds": 12.0,
+          "ev": 1.14,
+          "scores": {
+            "past": 75,
+            "course": 69,
+            "track": 64,
+            "training": 83
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎エイシンジュゲムは過去走スコア86点。AI勝率20.6%・期待値2.47で最上位評価。",
+        "course": "京都芝1800mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア81点。",
+        "pedigree": "騎手 北村友・調教師 藤原・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "4",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "4 - 6, 2",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050802"
+    },
+    "sun-京都-3": {
+      "id": "sun-京都-3",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 3,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 1200,
+      "condition": "良",
+      "time": "10:40",
+      "confidence": "C",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "ソヴァジーヌ",
+          "jockey": "松山",
+          "trainer": "小椋",
+          "mark": "◎",
+          "winProb": 8.7,
+          "odds": 12.0,
+          "ev": 1.04,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "スチールラン",
+          "jockey": "河原田",
+          "trainer": "浜田",
+          "mark": "○",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 5,
+          "name": "クラナカン",
+          "jockey": "田山",
+          "trainer": "安達",
+          "mark": "▲",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "イロアセヌ",
+          "jockey": "幸",
+          "trainer": "柴田",
+          "mark": "△",
+          "winProb": 8.5,
+          "odds": 12.0,
+          "ev": 1.02,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 6,
+          "num": 8,
+          "name": "スーサンウィナー",
+          "jockey": "森田",
+          "trainer": "笹田",
+          "mark": "☆",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.98,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ソヴァジーヌは過去走スコア68点。AI勝率8.7%・期待値1.04で最上位評価。",
+        "course": "京都芝1200mにおけるコース適性スコア70点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 松山・調教師 小椋・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 4, 5",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050803"
+    },
+    "sun-京都-4": {
+      "id": "sun-京都-4",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 4,
+      "name": "3歳以上1勝クラス",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "良",
+      "time": "11:10",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "エブリデイ",
+          "jockey": "秋山稔",
+          "trainer": "北出",
+          "mark": "◎",
+          "winProb": 13.3,
+          "odds": 12.0,
+          "ev": 1.59,
+          "scores": {
+            "past": 81,
+            "course": 84,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 7,
+          "num": 11,
+          "name": "バトルアックス",
+          "jockey": "吉村",
+          "trainer": "今野",
+          "mark": "○",
+          "winProb": 12.6,
+          "odds": 12.0,
+          "ev": 1.52,
+          "scores": {
+            "past": 77,
+            "course": 84,
+            "track": 61,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 13,
+          "name": "バンダムソレール",
+          "jockey": "森田",
+          "trainer": "小栗",
+          "mark": "▲",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.98,
+          "scores": {
+            "past": 72,
+            "course": 72,
+            "track": 82,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 14,
+          "name": "ワンダーイロネ",
+          "jockey": "河原田",
+          "trainer": "渡辺",
+          "mark": "△",
+          "winProb": 8.0,
+          "odds": 12.0,
+          "ev": 0.96,
+          "scores": {
+            "past": 81,
+            "course": 72,
+            "track": 56,
+            "training": 80
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "ルーポ",
+          "jockey": "小崎",
+          "trainer": "小崎",
+          "mark": "☆",
+          "winProb": 7.6,
+          "odds": 12.0,
+          "ev": 0.92,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 70,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎エブリデイは過去走スコア81点。AI勝率13.3%・期待値1.59で最上位評価。",
+        "course": "京都ダート1400mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア82点。",
+        "pedigree": "騎手 秋山稔・調教師 北出・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 11, 13",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050804"
+    },
+    "sun-京都-5": {
+      "id": "sun-京都-5",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 5,
+      "name": "3歳以上障害未勝利",
+      "grade": "平場",
+      "surface": "障害",
+      "distance": 2910,
+      "condition": "良",
+      "time": "11:40",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "アレナリア",
+          "jockey": "小牧加",
+          "trainer": "藤野",
+          "mark": "◎",
+          "winProb": 17.2,
+          "odds": 12.0,
+          "ev": 2.07,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 61,
+            "training": 78
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "サトノドルチェ",
+          "jockey": "大江圭",
+          "trainer": "蛯名利",
+          "mark": "○",
+          "winProb": 16.1,
+          "odds": 12.0,
+          "ev": 1.93,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "スノーリン",
+          "jockey": "水沼",
+          "trainer": "天間",
+          "mark": "▲",
+          "winProb": 14.6,
+          "odds": 12.0,
+          "ev": 1.75,
+          "scores": {
+            "past": 98,
+            "course": 69,
+            "track": 69,
+            "training": 79
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "ヤコブセン",
+          "jockey": "上野",
+          "trainer": "斎藤誠",
+          "mark": "△",
+          "winProb": 12.6,
+          "odds": 12.0,
+          "ev": 1.51,
+          "scores": {
+            "past": 91,
+            "course": 69,
+            "track": 64,
+            "training": 78
+          }
+        },
+        {
+          "waku": 8,
+          "num": 8,
+          "name": "ビップジーニー",
+          "jockey": "中村",
+          "trainer": "松下",
+          "mark": "☆",
+          "winProb": 12.5,
+          "odds": 12.0,
+          "ev": 1.5,
+          "scores": {
+            "past": 79,
+            "course": 65,
+            "track": 65,
+            "training": 77
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アレナリアは過去走スコア98点。AI勝率17.2%・期待値2.07で最上位評価。",
+        "course": "京都障害2910mにおけるコース適性スコア69点。",
+        "track": "馬場状態「良」での適性スコア61点。",
+        "pedigree": "騎手 小牧加・調教師 藤野・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "4",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "4 - 2, 1",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050805"
+    },
+    "sun-京都-6": {
+      "id": "sun-京都-6",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 6,
+      "name": "2歳新馬",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 2000,
+      "condition": "良",
+      "time": "12:30",
+      "confidence": "C",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 4,
+          "num": 6,
+          "name": "フレアクラウン",
+          "jockey": "永島",
+          "trainer": "高橋康",
+          "mark": "◎",
+          "winProb": 8.6,
+          "odds": 12.0,
+          "ev": 1.03,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 3,
+          "num": 4,
+          "name": "ドゥーンオール",
+          "jockey": "田山",
+          "trainer": "緒方",
+          "mark": "○",
+          "winProb": 8.3,
+          "odds": 12.0,
+          "ev": 1.0,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 4,
+          "num": 5,
+          "name": "ゾーン",
+          "jockey": "富田",
+          "trainer": "武英",
+          "mark": "▲",
+          "winProb": 8.0,
+          "odds": 12.0,
+          "ev": 0.96,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "ジュンスターダム",
+          "jockey": "吉村",
+          "trainer": "清水久",
+          "mark": "△",
+          "winProb": 8.0,
+          "odds": 12.0,
+          "ev": 0.96,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        },
+        {
+          "waku": 5,
+          "num": 8,
+          "name": "ロードマイラヴァー",
+          "jockey": "西村淳",
+          "trainer": "杉山晴",
+          "mark": "☆",
+          "winProb": 7.5,
+          "odds": 12.0,
+          "ev": 0.89,
+          "scores": {
+            "past": 68,
+            "course": 70,
+            "track": 69,
+            "training": 80
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎フレアクラウンは過去走スコア68点。AI勝率8.6%・期待値1.03で最上位評価。",
+        "course": "京都芝2000mにおけるコース適性スコア70点。",
+        "track": "馬場状態「良」での適性スコア69点。",
+        "pedigree": "騎手 永島・調教師 高橋康・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "6",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "6 - 4, 5",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050806"
+    },
+    "sun-京都-7": {
+      "id": "sun-京都-7",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 7,
+      "name": "3歳以上1勝クラス",
+      "grade": "平場",
+      "surface": "ダート",
+      "distance": 1800,
+      "condition": "良",
+      "time": "13:01",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 8,
+          "name": "アラムシャピラス",
+          "jockey": "松山",
+          "trainer": "池江",
+          "mark": "◎",
+          "winProb": 12.4,
+          "odds": 12.0,
+          "ev": 1.48,
+          "scores": {
+            "past": 84,
+            "course": 76,
+            "track": 98,
+            "training": 86
+          }
+        },
+        {
+          "waku": 7,
+          "num": 13,
+          "name": "ララディアーブル",
+          "jockey": "菅原明",
+          "trainer": "松下",
+          "mark": "○",
+          "winProb": 11.4,
+          "odds": 12.0,
+          "ev": 1.37,
+          "scores": {
+            "past": 85,
+            "course": 84,
+            "track": 70,
+            "training": 83
+          }
+        },
+        {
+          "waku": 2,
+          "num": 3,
+          "name": "アイランド",
+          "jockey": "吉村",
+          "trainer": "清水久",
+          "mark": "▲",
+          "winProb": 10.8,
+          "odds": 12.0,
+          "ev": 1.3,
+          "scores": {
+            "past": 73,
+            "course": 76,
+            "track": 97,
+            "training": 85
+          }
+        },
+        {
+          "waku": 5,
+          "num": 9,
+          "name": "ポップアップ",
+          "jockey": "河原田",
+          "trainer": "寺島",
+          "mark": "△",
+          "winProb": 9.4,
+          "odds": 12.0,
+          "ev": 1.13,
+          "scores": {
+            "past": 68,
+            "course": 74,
+            "track": 93,
+            "training": 86
+          }
+        },
+        {
+          "waku": 6,
+          "num": 10,
+          "name": "エイシンティザー",
+          "jockey": "川田",
+          "trainer": "吉村",
+          "mark": "☆",
+          "winProb": 8.2,
+          "odds": 12.0,
+          "ev": 0.98,
+          "scores": {
+            "past": 81,
+            "course": 72,
+            "track": 77,
+            "training": 85
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アラムシャピラスは過去走スコア84点。AI勝率12.4%・期待値1.48で最上位評価。",
+        "course": "京都ダート1800mにおけるコース適性スコア76点。",
+        "track": "馬場状態「良」での適性スコア98点。",
+        "pedigree": "騎手 松山・調教師 池江・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "8",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "8 - 13, 3",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050807"
+    },
+    "sun-京都-8": {
+      "id": "sun-京都-8",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 8,
+      "name": "3歳以上2勝クラス",
+      "grade": "平場",
+      "surface": "芝",
+      "distance": 2200,
+      "condition": "良",
+      "time": "13:30",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "ブレナヴォン",
+          "jockey": "松山",
+          "trainer": "池江",
+          "mark": "◎",
+          "winProb": 18.4,
+          "odds": 12.0,
+          "ev": 2.21,
+          "scores": {
+            "past": 85,
+            "course": 80,
+            "track": 97,
+            "training": 86
+          }
+        },
+        {
+          "waku": 6,
+          "num": 9,
+          "name": "サトノアグード",
+          "jockey": "北村友",
+          "trainer": "藤原",
+          "mark": "○",
+          "winProb": 16.0,
+          "odds": 12.0,
+          "ev": 1.91,
+          "scores": {
+            "past": 89,
+            "course": 85,
+            "track": 93,
+            "training": 86
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "プレスバーン",
+          "jockey": "川田",
+          "trainer": "石坂",
+          "mark": "▲",
+          "winProb": 14.7,
+          "odds": 12.0,
+          "ev": 1.76,
+          "scores": {
+            "past": 84,
+            "course": 85,
+            "track": 97,
+            "training": 86
+          }
+        },
+        {
+          "waku": 8,
+          "num": 12,
+          "name": "フウセン",
+          "jockey": "鮫島駿",
+          "trainer": "杉山晴",
+          "mark": "△",
+          "winProb": 9.3,
+          "odds": 12.0,
+          "ev": 1.12,
+          "scores": {
+            "past": 80,
+            "course": 84,
+            "track": 87,
+            "training": 84
+          }
+        },
+        {
+          "waku": 4,
+          "num": 5,
+          "name": "ビップヴォルフ",
+          "jockey": "松若",
+          "trainer": "小椋",
+          "mark": "☆",
+          "winProb": 7.2,
+          "odds": 12.0,
+          "ev": 0.86,
+          "scores": {
+            "past": 81,
+            "course": 76,
+            "track": 82,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ブレナヴォンは過去走スコア85点。AI勝率18.4%・期待値2.21で最上位評価。",
+        "course": "京都芝2200mにおけるコース適性スコア80点。",
+        "track": "馬場状態「良」での適性スコア97点。",
+        "pedigree": "騎手 松山・調教師 池江・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 9, 1",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050808"
+    },
+    "sun-京都-9": {
+      "id": "sun-京都-9",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 9,
+      "name": "白菊賞",
+      "grade": "特別",
+      "surface": "芝",
+      "distance": 1600,
+      "condition": "良",
+      "time": "14:05",
+      "confidence": "A",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "マーゴットプレ",
+          "jockey": "菱田",
+          "trainer": "小林",
+          "mark": "◎",
+          "winProb": 28.0,
+          "odds": 12.0,
+          "ev": 3.36,
+          "scores": {
+            "past": 84,
+            "course": 80,
+            "track": 74,
+            "training": 84
+          }
+        },
+        {
+          "waku": 5,
+          "num": 5,
+          "name": "チカバリエンテ",
+          "jockey": "松若",
+          "trainer": "藤野",
+          "mark": "○",
+          "winProb": 16.3,
+          "odds": 12.0,
+          "ev": 1.96,
+          "scores": {
+            "past": 73,
+            "course": 70,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 4,
+          "num": 4,
+          "name": "ビンチャリ",
+          "jockey": "川田",
+          "trainer": "千田",
+          "mark": "▲",
+          "winProb": 14.0,
+          "odds": 12.0,
+          "ev": 1.68,
+          "scores": {
+            "past": 86,
+            "course": 72,
+            "track": 81,
+            "training": 87
+          }
+        },
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ティアラード",
+          "jockey": "北村友",
+          "trainer": "小栗",
+          "mark": "△",
+          "winProb": 12.2,
+          "odds": 12.0,
+          "ev": 1.47,
+          "scores": {
+            "past": 77,
+            "course": 76,
+            "track": 74,
+            "training": 85
+          }
+        },
+        {
+          "waku": 8,
+          "num": 8,
+          "name": "セーニョレガーレ",
+          "jockey": "斎藤",
+          "trainer": "河嶋",
+          "mark": "☆",
+          "winProb": 9.6,
+          "odds": 12.0,
+          "ev": 1.15,
+          "scores": {
+            "past": 77,
+            "course": 76,
+            "track": 74,
+            "training": 84
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎マーゴットプレは過去走スコア84点。AI勝率28.0%・期待値3.36で最上位評価。",
+        "course": "京都芝1600mにおけるコース適性スコア80点。",
+        "track": "馬場状態「良」での適性スコア74点。",
+        "pedigree": "騎手 菱田・調教師 小林・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "3",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "3 - 5, 4",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050809"
+    },
+    "sun-京都-10": {
+      "id": "sun-京都-10",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 10,
+      "name": "花園S",
+      "grade": "特別",
+      "surface": "ダート",
+      "distance": 1800,
+      "condition": "良",
+      "time": "14:41",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 5,
+          "num": 7,
+          "name": "ゴッドエスパーダ",
+          "jockey": "角田和",
+          "trainer": "角田",
+          "mark": "◎",
+          "winProb": 17.5,
+          "odds": 12.0,
+          "ev": 2.1,
+          "scores": {
+            "past": 80,
+            "course": 84,
+            "track": 77,
+            "training": 84
+          }
+        },
+        {
+          "waku": 5,
+          "num": 6,
+          "name": "タガノエルー",
+          "jockey": "秋山稔",
+          "trainer": "宮",
+          "mark": "○",
+          "winProb": 14.6,
+          "odds": 12.0,
+          "ev": 1.75,
+          "scores": {
+            "past": 80,
+            "course": 84,
+            "track": 81,
+            "training": 86
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "ハリウッドブルース",
+          "jockey": "斎藤",
+          "trainer": "浜田",
+          "mark": "▲",
+          "winProb": 11.7,
+          "odds": 12.0,
+          "ev": 1.41,
+          "scores": {
+            "past": 76,
+            "course": 70,
+            "track": 81,
+            "training": 82
+          }
+        },
+        {
+          "waku": 7,
+          "num": 10,
+          "name": "ロードヴォイジャー",
+          "jockey": "西村淳",
+          "trainer": "坂口",
+          "mark": "△",
+          "winProb": 9.9,
+          "odds": 12.0,
+          "ev": 1.19,
+          "scores": {
+            "past": 80,
+            "course": 92,
+            "track": 87,
+            "training": 84
+          }
+        },
+        {
+          "waku": 6,
+          "num": 9,
+          "name": "ゲキザル",
+          "jockey": "藤懸",
+          "trainer": "青木",
+          "mark": "☆",
+          "winProb": 9.3,
+          "odds": 12.0,
+          "ev": 1.12,
+          "scores": {
+            "past": 75,
+            "course": 70,
+            "track": 70,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ゴッドエスパーダは過去走スコア80点。AI勝率17.5%・期待値2.10で最上位評価。",
+        "course": "京都ダート1800mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア77点。",
+        "pedigree": "騎手 角田和・調教師 角田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 6, 2",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050810"
+    },
+    "sun-京都-11": {
+      "id": "sun-京都-11",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 11,
+      "name": "オータムリーフS",
+      "grade": "OP",
+      "surface": "ダート",
+      "distance": 1400,
+      "condition": "良",
+      "time": "15:15",
+      "confidence": "B",
+      "analysisMode": "定量モデル + 定性メモ枠",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 6,
+          "num": 7,
+          "name": "アスクアイルビゼア",
+          "jockey": "岩田康",
+          "trainer": "矢作",
+          "mark": "◎",
+          "winProb": 13.8,
+          "odds": 12.0,
+          "ev": 1.66,
+          "scores": {
+            "past": 78,
+            "course": 84,
+            "track": 73,
+            "training": 81
+          }
+        },
+        {
+          "waku": 7,
+          "num": 10,
+          "name": "ルークススペイ",
+          "jockey": "川田",
+          "trainer": "伊藤圭",
+          "mark": "○",
+          "winProb": 13.3,
+          "odds": 12.0,
+          "ev": 1.59,
+          "scores": {
+            "past": 84,
+            "course": 72,
+            "track": 74,
+            "training": 84
+          }
+        },
+        {
+          "waku": 8,
+          "num": 11,
+          "name": "ニシキギミッチー",
+          "jockey": "北村友",
+          "trainer": "鈴木伸",
+          "mark": "▲",
+          "winProb": 11.1,
+          "odds": 12.0,
+          "ev": 1.34,
+          "scores": {
+            "past": 82,
+            "course": 84,
+            "track": 74,
+            "training": 82
+          }
+        },
+        {
+          "waku": 3,
+          "num": 3,
+          "name": "ノーブルロジャー",
+          "jockey": "菅原明",
+          "trainer": "吉岡",
+          "mark": "△",
+          "winProb": 10.4,
+          "odds": 12.0,
+          "ev": 1.25,
+          "scores": {
+            "past": 84,
+            "course": 76,
+            "track": 64,
+            "training": 84
+          }
+        },
+        {
+          "waku": 2,
+          "num": 2,
+          "name": "ヒルノドゴール",
+          "jockey": "酒井",
+          "trainer": "北出",
+          "mark": "☆",
+          "winProb": 10.2,
+          "odds": 12.0,
+          "ev": 1.22,
+          "scores": {
+            "past": 81,
+            "course": 79,
+            "track": 70,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎アスクアイルビゼアは過去走スコア78点。AI勝率13.8%・期待値1.66で最上位評価。",
+        "course": "京都ダート1400mにおけるコース適性スコア84点。",
+        "track": "馬場状態「良」での適性スコア73点。",
+        "pedigree": "騎手 岩田康・調教師 矢作・種牡馬コース実績を定量モデルに反映。",
+        "news": "【重賞定性メモ】栗東坂路で自己ベスト水準の時計。内枠先行の馬場バイアスとも合致。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "7",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "7 - 10, 11",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050811"
+    },
+    "sun-京都-12": {
+      "id": "sun-京都-12",
+      "day": "sun",
+      "date": "2026-11-29",
+      "venue": "京都",
+      "raceNum": 12,
+      "name": "京阪杯",
+      "grade": "OP",
+      "surface": "芝",
+      "distance": 1200,
+      "condition": "良",
+      "time": "16:15",
+      "confidence": "B",
+      "analysisMode": "定量モデル（LightGBM自動）",
+      "predictedAt": "2026-12-02T16:46:51+09:00",
+      "horses": [
+        {
+          "waku": 1,
+          "num": 1,
+          "name": "ジェニファー",
+          "jockey": "松山",
+          "trainer": "浜田",
+          "mark": "◎",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 83,
+            "course": 76,
+            "track": 74,
+            "training": 86
+          }
+        },
+        {
+          "waku": 3,
+          "num": 6,
+          "name": "インブロリオ",
+          "jockey": "川田",
+          "trainer": "吉村",
+          "mark": "○",
+          "winProb": 9.1,
+          "odds": 12.0,
+          "ev": 1.1,
+          "scores": {
+            "past": 78,
+            "course": 84,
+            "track": 87,
+            "training": 84
+          }
+        },
+        {
+          "waku": 3,
+          "num": 5,
+          "name": "レイピア",
+          "jockey": "佐々木",
+          "trainer": "中竹",
+          "mark": "▲",
+          "winProb": 8.8,
+          "odds": 12.0,
+          "ev": 1.06,
+          "scores": {
+            "past": 79,
+            "course": 76,
+            "track": 82,
+            "training": 83
+          }
+        },
+        {
+          "waku": 6,
+          "num": 12,
+          "name": "デアヴェローチェ",
+          "jockey": "北村友",
+          "trainer": "上村",
+          "mark": "△",
+          "winProb": 8.8,
+          "odds": 12.0,
+          "ev": 1.05,
+          "scores": {
+            "past": 81,
+            "course": 84,
+            "track": 74,
+            "training": 84
+          }
+        },
+        {
+          "waku": 4,
+          "num": 7,
+          "name": "リリージョワ",
+          "jockey": "浜中",
+          "trainer": "武幸",
+          "mark": "☆",
+          "winProb": 8.7,
+          "odds": 12.0,
+          "ev": 1.05,
+          "scores": {
+            "past": 78,
+            "course": 92,
+            "track": 82,
+            "training": 82
+          }
+        }
+      ],
+      "rationale": {
+        "past": "◎ジェニファーは過去走スコア83点。AI勝率9.1%・期待値1.10で最上位評価。",
+        "course": "京都芝1200mにおけるコース適性スコア76点。",
+        "track": "馬場状態「良」での適性スコア74点。",
+        "pedigree": "騎手 松山・調教師 浜田・種牡馬コース実績を定量モデルに反映。",
+        "news": "【定量モデル自動算出】過去走・コース・馬場・血統・騎手の特徴量モデルによる予測。"
+      },
+      "bets": [
+        {
+          "type": "単勝",
+          "combo": "1",
+          "amount": 500,
+          "expectedReturn": "6,000円"
+        },
+        {
+          "type": "馬連",
+          "combo": "1 - 6, 5",
+          "amount": 500,
+          "expectedReturn": "5,100円〜6,900円"
+        }
+      ],
+      "netkeibaRaceId": "202608050812"
+    }
+  }
+}

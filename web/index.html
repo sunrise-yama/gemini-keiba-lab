@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEMINI KEIBA LAB — JRA土日全レース予想＆AI戦績トラッカー</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body class="min-h-screen flex flex-col bg-slate-100 text-slate-900">
+
+  <!-- Top System Status Bar -->
+  <div class="bg-slate-950 text-slate-300 text-[11px] py-1.5 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span id="data-mode-badge" class="inline-flex items-center px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-bold border border-amber-400/30 shrink-0">
+          データ読込中...
+        </span>
+        <span class="truncate text-slate-400">閲覧専用（購入機能なし・JRAアプリ手動購入）</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-400 tabular-nums">
+        <span id="data-updated-at">更新: --</span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline">ショートカット: <kbd class="px-1 py-0.5 rounded bg-slate-800 text-slate-200 border border-slate-700 text-[10px]">←</kbd> <kbd class="px-1 py-0.5 rounded bg-slate-800 text-slate-200 border border-slate-700 text-[10px]">→</kbd> レース移動</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slim Terminal Hero Banner -->
+  <header class="relative overflow-hidden bg-emerald-950 text-white border-b border-emerald-900/60">
+    <div class="absolute inset-0">
+      <img
+        src="./assets/hero-horse.jpg"
+        alt="芝コースを颯爽と走る競走馬"
+        class="w-full h-full object-cover object-[75%_22%]"
+      />
+      <div class="absolute inset-0 turf-hero-overlay"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div class="max-w-xl">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 text-[11px] font-semibold text-emerald-100">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            <span>JRA土日全レース定量分析 × 回収率検証ターミナル</span>
+          </div>
+          <h1 class="mt-1.5 text-xl sm:text-2xl font-extrabold tracking-tight leading-tight flex items-center gap-2">
+            <span>GEMINI KEIBA LAB</span>
+            <span id="hero-model-tag" class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 border border-emerald-400/30 hidden sm:inline">v0.1</span>
+          </h1>
+          <p class="mt-1 text-xs sm:text-sm text-emerald-50/85 leading-snug">
+            過去走・コース適性・馬場・血統を自動評価。1R=1,000円均等買いの通算戦績で予想精度を客観検証します。
+          </p>
+        </div>
+
+        <!-- Compact KPI Strip (AI戦績 + オレ戦績) -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 lg:w-[640px] shrink-0">
+          <div class="bg-slate-950/70 backdrop-blur-md border border-emerald-400/30 rounded-lg px-3 py-2.5">
+            <div class="text-[10px] text-emerald-300 font-semibold uppercase tracking-wide">AI通算回収率</div>
+            <div id="hero-roi" class="mt-0.5 text-lg sm:text-xl font-extrabold text-amber-300 tabular-nums whitespace-nowrap leading-tight">--%</div>
+            <div id="hero-roi-sub" class="text-[10px] text-slate-300 mt-1 tabular-nums whitespace-nowrap">的中 -- / -- R</div>
+          </div>
+          <div class="bg-slate-950/70 backdrop-blur-md border border-emerald-400/30 rounded-lg px-3 py-2.5">
+            <div class="text-[10px] text-emerald-300 font-semibold uppercase tracking-wide">AI仮想収支</div>
+            <div id="hero-profit" class="mt-0.5 text-lg sm:text-xl font-extrabold text-emerald-300 tabular-nums whitespace-nowrap leading-tight">--</div>
+            <div id="hero-hit" class="text-[10px] text-slate-300 mt-1 tabular-nums whitespace-nowrap">的中率 --%</div>
+          </div>
+          <div class="bg-slate-950/70 backdrop-blur-md border border-sky-400/40 rounded-lg px-3 py-2.5">
+            <div class="text-[10px] text-sky-300 font-semibold uppercase tracking-wide">オレ通算回収率</div>
+            <div id="hero-user-roi" class="mt-0.5 text-lg sm:text-xl font-extrabold text-sky-300 tabular-nums whitespace-nowrap leading-tight">--%</div>
+            <div id="hero-user-sub" class="text-[10px] text-slate-300 mt-1 tabular-nums whitespace-nowrap">的中 -- / -- R</div>
+          </div>
+          <div class="bg-slate-950/70 backdrop-blur-md border border-sky-400/40 rounded-lg px-3 py-2.5">
+            <div class="text-[10px] text-sky-300 font-semibold uppercase tracking-wide">オレ実収支</div>
+            <div id="hero-user-profit" class="mt-0.5 text-lg sm:text-xl font-extrabold text-white tabular-nums whitespace-nowrap leading-tight">--</div>
+            <div id="hero-weekly-sub" class="text-[10px] text-slate-300 mt-1 truncate tabular-nums">今週対象 --R</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-2 overflow-x-auto no-scrollbar">
+      <div class="flex items-center gap-1 sm:gap-1.5" role="tablist">
+        <button id="nav-predictions" data-tab="predictions" class="tab-btn tab-active px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold whitespace-nowrap transition">
+          今週の全レース予想
+        </button>
+        <button id="nav-stats" data-tab="stats" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 whitespace-nowrap transition">
+          AI＆オレ戦績
+        </button>
+        <button id="nav-history" data-tab="history" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 whitespace-nowrap transition">
+          過去の戦績ログ
+        </button>
+        <button id="nav-integration" data-tab="integration" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 whitespace-nowrap transition">
+          データ連携・仕様
+        </button>
+      </div>
+      <div class="hidden md:flex items-center gap-2 text-xs text-slate-500 whitespace-nowrap shrink-0">
+        <span>注目ピン留め</span>
+        <span id="pin-count-badge" class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold tabular-nums">0件</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
+
+    <!-- Error / Loading Fallback Banner -->
+    <div id="load-error-banner" class="hidden mb-4 bg-rose-50 border border-rose-200 text-rose-800 rounded-xl p-4 text-xs sm:text-sm"></div>
+
+    <!-- ================= TAB 1: PREDICTIONS ================= -->
+    <section id="tab-predictions" class="tab-panel space-y-4">
+
+      <!-- Quick Spotlight Bar: 今日の勝負レース (自信度 S・A / 期待値 1.20以上) -->
+      <div class="bg-slate-900 text-white rounded-xl border border-slate-800 shadow-sm p-3 sm:p-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <div class="flex items-center gap-2">
+            <span class="inline-flex items-center px-2 py-0.5 rounded bg-amber-400 text-slate-950 text-[11px] font-extrabold">勝負候補</span>
+            <h2 class="text-xs sm:text-sm font-bold text-slate-100">今日の勝負レース クイック抽出（自信度 S・A ／ 期待値 1.20以上）</h2>
+          </div>
+          <div class="flex items-center gap-1.5 text-[11px]">
+            <button data-spot-scope="day" class="spot-scope-btn px-2.5 py-1 rounded-md font-bold bg-emerald-600 text-white transition">選択日のみ</button>
+            <button data-spot-scope="all" class="spot-scope-btn px-2.5 py-1 rounded-md font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition">土日すべて</button>
+          </div>
+        </div>
+        <div id="spotlight-bar" class="flex items-stretch gap-2 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+
+      <!-- Compact Control Matrix: Day × Venue × 1R-12R -->
+      <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-3.5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2.5">
+          <div id="day-buttons" class="flex flex-wrap items-center gap-1.5"></div>
+          <div id="venue-buttons" class="flex flex-wrap items-center gap-1.5"></div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-slate-100">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button data-rfilter="all" class="rfilter-btn px-2.5 py-1 rounded-md text-xs font-bold bg-slate-900 text-white transition">全12R</button>
+            <button data-rfilter="high" class="rfilter-btn px-2.5 py-1 rounded-md text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">自信度 S・A</button>
+            <button data-rfilter="value" class="rfilter-btn px-2.5 py-1 rounded-md text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">期待値 1.20+</button>
+            <button data-rfilter="main" class="rfilter-btn px-2.5 py-1 rounded-md text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">重賞・特別</button>
+            <button data-rfilter="pinned" class="rfilter-btn px-2.5 py-1 rounded-md text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">★ ピン留め</button>
+          </div>
+          <div class="flex items-center gap-1.5 text-[11px] text-slate-500">
+            <button id="prev-race-btn" class="px-2 py-1 rounded border border-slate-200 hover:bg-slate-100 font-bold text-slate-700" title="前のレース (←)">← 前R</button>
+            <button id="next-race-btn" class="px-2 py-1 rounded border border-slate-200 hover:bg-slate-100 font-bold text-slate-700" title="次のレース (→)">次R →</button>
+          </div>
+        </div>
+
+        <!-- 1R - 12R Race Selector Grid -->
+        <div id="race-grid" class="grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-12 gap-1.5"></div>
+      </div>
+
+      <!-- High-Density Selected Race Detail -->
+      <div id="race-detail-container" class="space-y-4"></div>
+    </section>
+
+    <!-- ================= TAB 2: STATS DASHBOARD ================= -->
+    <section id="tab-stats" class="tab-panel hidden space-y-4">
+      <!-- Stats Filters -->
+      <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-bold text-slate-500 mr-1">集計期間</span>
+          <button data-period="all" class="period-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-800 text-white">全期間</button>
+          <button data-period="3m" class="period-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">直近3ヶ月</button>
+          <button data-period="1m" class="period-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">直近1ヶ月</button>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-xs font-bold text-slate-500 mr-1">券種</span>
+          <button data-bettype="all" class="bettype-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white">全券種合算</button>
+          <button data-bettype="win" class="bettype-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">単勝</button>
+          <button data-bettype="quinella" class="bettype-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">馬連</button>
+          <button data-bettype="trio" class="bettype-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">三連複</button>
+        </div>
+      </div>
+
+      <!-- Verdict Summary Card -->
+      <div id="verdict-card" class="bg-gradient-to-r from-slate-900 via-emerald-950 to-emerald-900 text-white rounded-xl p-4 sm:p-5 border border-emerald-800/60 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">使える予想屋判定（自動診断）</div>
+          <h2 id="verdict-title" class="text-lg sm:text-xl font-extrabold mt-1">--</h2>
+          <p id="verdict-desc" class="text-xs sm:text-sm text-emerald-100/85 mt-1">--</p>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5 shrink-0">
+          <div class="bg-white/10 rounded-lg p-2.5 text-center min-w-[88px]">
+            <div class="text-[10px] text-emerald-200">期間回収率</div>
+            <div id="stat-roi" class="text-lg font-extrabold text-amber-300 mt-0.5 tabular-nums">--%</div>
+          </div>
+          <div class="bg-white/10 rounded-lg p-2.5 text-center min-w-[88px]">
+            <div class="text-[10px] text-emerald-200">期間的中率</div>
+            <div id="stat-hit" class="text-lg font-extrabold text-white mt-0.5 tabular-nums">--%</div>
+          </div>
+          <div class="bg-white/10 rounded-lg p-2.5 text-center min-w-[88px]">
+            <div class="text-[10px] text-emerald-200">対象レース</div>
+            <div id="stat-count" class="text-lg font-extrabold text-white mt-0.5 tabular-nums">--R</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI vs オレ 戦績比較カード -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-white rounded-xl border-2 border-emerald-600/40 shadow-xs p-4">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-extrabold badge-ai-hit">AI（Gemini）通算戦績</span>
+            <span id="cmp-ai-count" class="text-xs font-bold text-slate-500 tabular-nums">--R</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center tabular-nums">
+            <div class="bg-emerald-50/70 rounded-lg p-2.5">
+              <div class="text-[10px] text-emerald-900 font-semibold">回収率</div>
+              <div id="cmp-ai-roi" class="text-lg font-extrabold text-emerald-800">--%</div>
+            </div>
+            <div class="bg-emerald-50/70 rounded-lg p-2.5">
+              <div class="text-[10px] text-emerald-900 font-semibold">的中率</div>
+              <div id="cmp-ai-hit" class="text-lg font-extrabold text-slate-900">--%</div>
+            </div>
+            <div class="bg-emerald-50/70 rounded-lg p-2.5">
+              <div class="text-[10px] text-emerald-900 font-semibold">収支</div>
+              <div id="cmp-ai-profit" class="text-lg font-extrabold text-emerald-700">--</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border-2 border-sky-600/40 shadow-xs p-4">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-extrabold badge-user-hit">オレ（実購入）マイ戦績</span>
+            <span id="cmp-user-count" class="text-xs font-bold text-slate-500 tabular-nums">--R / --点</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center tabular-nums">
+            <div class="bg-sky-50/70 rounded-lg p-2.5">
+              <div class="text-[10px] text-sky-900 font-semibold">回収率</div>
+              <div id="cmp-user-roi" class="text-lg font-extrabold text-sky-800">--%</div>
+            </div>
+            <div class="bg-sky-50/70 rounded-lg p-2.5">
+              <div class="text-[10px] text-sky-900 font-semibold">的中率</div>
+              <div id="cmp-user-hit" class="text-lg font-extrabold text-slate-900">--%</div>
+            </div>
+            <div class="bg-sky-50/70 rounded-lg p-2.5">
+              <div class="text-[10px] text-sky-900 font-semibold">実収支</div>
+              <div id="cmp-user-profit" class="text-lg font-extrabold text-sky-700">--</div>
+            </div>
+          </div>
+          <div id="cmp-user-totals" class="mt-2 text-[11px] text-slate-500 tabular-nums text-right">投資 --円 ／ 払戻 --円</div>
+        </div>
+      </div>
+
+      <!-- Charts Row 1: Cumulative Profit + Confidence ROI -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 bg-white rounded-xl border border-slate-200 shadow-xs p-4 sm:p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h3 class="text-sm sm:text-base font-extrabold text-slate-900">仮想累積収支の推移（1レース1,000円固定）</h3>
+              <p class="text-xs text-slate-500">レース前に保存した予想と確定払戻金を機械的に照合</p>
+            </div>
+            <span id="chart-profit-badge" class="px-2.5 py-1 rounded-md text-xs font-bold bg-emerald-100 text-emerald-800 tabular-nums">--</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="profitChart"></canvas>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-4 sm:p-5">
+          <h3 class="text-sm sm:text-base font-extrabold text-slate-900">自信度別 回収率（%）</h3>
+          <p class="text-xs text-slate-500 mb-3">S・Aランクの優位性を検証</p>
+          <div class="relative h-64">
+            <canvas id="confidenceChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Row 2: Venue ROI & Condition ROI -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-4 sm:p-5">
+          <h3 class="text-sm sm:text-base font-extrabold text-slate-900">開催場別 回収率（%）</h3>
+          <p class="text-xs text-slate-500 mb-3">100%超えの得意な競馬場を可視化</p>
+          <div class="relative h-60">
+            <canvas id="venueChart"></canvas>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-4 sm:p-5">
+          <h3 class="text-sm sm:text-base font-extrabold text-slate-900">条件別 回収率（芝/ダート・馬場・クラス）</h3>
+          <p class="text-xs text-slate-500 mb-3">重賞・道悪など勝負すべき条件を把握</p>
+          <div class="relative h-60">
+            <canvas id="conditionChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 3: HISTORY LOG ================= -->
+    <section id="tab-history" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="history-search" type="text" placeholder="レース名・馬名で検索..." class="px-3 py-1.5 text-xs sm:text-sm border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-emerald-600 w-48 sm:w-56" />
+          <select id="history-venue-filter" class="px-2.5 py-1.5 text-xs sm:text-sm border border-slate-300 rounded-lg bg-white">
+            <option value="all">全開催場</option>
+            <option value="東京">東京</option>
+            <option value="中山">中山</option>
+            <option value="京都">京都</option>
+            <option value="阪神">阪神</option>
+            <option value="中京">中京</option>
+            <option value="新潟">新潟</option>
+            <option value="福島">福島</option>
+            <option value="小倉">小倉</option>
+            <option value="札幌">札幌</option>
+            <option value="函館">函館</option>
+          </select>
+          <select id="history-result-filter" class="px-2.5 py-1.5 text-xs sm:text-sm border border-slate-300 rounded-lg bg-white">
+            <option value="all">全結果</option>
+            <option value="hit">的中のみ</option>
+            <option value="miss">不的中のみ</option>
+          </select>
+          <select id="history-conf-filter" class="px-2.5 py-1.5 text-xs sm:text-sm border border-slate-300 rounded-lg bg-white">
+            <option value="all">全自信度</option>
+            <option value="S">自信度 S</option>
+            <option value="A">自信度 A</option>
+            <option value="B">自信度 B</option>
+            <option value="C">自信度 C</option>
+          </select>
+        </div>
+        <div id="history-summary-text" class="text-xs font-bold text-slate-600 tabular-nums">--</div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 shadow-xs overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-slate-50 border-b border-slate-200 text-slate-600">
+                <th class="py-2.5 px-3.5 font-bold">日付</th>
+                <th class="py-2.5 px-3 font-bold">場・R</th>
+                <th class="py-2.5 px-3 font-bold">レース名</th>
+                <th class="py-2.5 px-3 font-bold">自信度</th>
+                <th class="py-2.5 px-3 font-bold">本命 ◎</th>
+                <th class="py-2.5 px-3 font-bold">推奨買い目</th>
+                <th class="py-2.5 px-3 font-bold text-center">的中印 (AI / オレ)</th>
+                <th class="py-2.5 px-3.5 font-bold text-right">収支 / 払戻</th>
+              </tr>
+            </thead>
+            <tbody id="history-tbody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 4: INTEGRATION & SCHEMA ================= -->
+    <section id="tab-integration" class="tab-panel hidden space-y-4">
+      <div class="bg-white rounded-xl border border-slate-200 shadow-xs p-5 space-y-4">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <span class="inline-flex px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-800">JSONデータ契約 v1.0.0</span>
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mt-1.5">Pythonパイプライン連携（data/keiba_data.json）</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+              起動時に <code class="px-1.5 py-0.5 bg-slate-100 rounded text-slate-800">./data/keiba_data.json</code> を自動読み込みします。別のJSONファイルをローカルで一時検証することも可能です。
+            </p>
+          </div>
+          <button id="reload-json-btn" class="px-3.5 py-2 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition shrink-0">
+            最新JSONを再読込
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border border-dashed border-emerald-400 bg-emerald-50/50 rounded-xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <h3 class="text-sm font-bold text-emerald-950">ローカルJSONの即時テスト読込</h3>
+              <p class="text-xs text-emerald-900/80 mt-1">Pythonパイプラインが生成した任意の <code>keiba_data.json</code> を選択して画面表示を確認できます。</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <label class="cursor-pointer inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition">
+                <span>JSONファイルを選択</span>
+                <input id="json-upload-input" type="file" accept=".json" class="hidden" />
+              </label>
+              <button id="download-current-json" class="px-3.5 py-2 rounded-lg bg-white border border-emerald-300 text-emerald-900 hover:bg-emerald-100 text-xs font-bold transition">
+                現在のJSONを保存
+              </button>
+            </div>
+          </div>
+
+          <div class="border border-slate-200 bg-slate-50 rounded-xl p-4 space-y-2 text-xs text-slate-700">
+            <h3 class="text-sm font-bold text-slate-900">現在の読込メタ情報</h3>
+            <div id="meta-info-box" class="space-y-1 tabular-nums"></div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs sm:text-sm font-bold text-slate-800 mb-2">JSONスキーマ構造（概要）</h3>
+          <pre id="schema-preview" class="bg-slate-950 text-emerald-200 text-[11px] p-4 rounded-xl overflow-x-auto leading-relaxed"></pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- History Detail Modal -->
+  <div id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-slate-900 text-white px-5 py-3 flex items-center justify-between">
+        <h3 id="modal-title" class="font-bold text-sm sm:text-base">レース検証詳細</h3>
+        <button id="modal-close" class="text-slate-300 hover:text-white text-xl font-bold leading-none">&times;</button>
+      </div>
+      <div id="modal-body" class="p-5 space-y-3 text-sm text-slate-700"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg shadow-xl border border-slate-700"></div>
+
+  <footer class="bg-white border-t border-slate-200 py-3.5 px-4 text-center text-[11px] text-slate-500">
+    GEMINI KEIBA LAB（閲覧専用・自動投票なし） — 馬券の購入はJRA公式アプリ等からご自身の判断で行ってください
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
