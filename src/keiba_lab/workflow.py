@@ -354,11 +354,14 @@ def _simulate_results_for_snapshot(snapshot: dict[str, Any], seed: int = 202611)
 
 
 def _evaluate_race_bets(race: dict[str, Any], result: dict[str, Any]) -> tuple[bool, int, str]:
-    """レース前買い目（仮想1,000円）と確定結果を照合し (hit, payout, summary) を返す。"""
+    """レース前買い目（単勝・馬連・三連複・3連単）と確定結果を照合し (hit, payout, summary) を返す。"""
     winner = int(result["winnerNum"])
     second = int(result.get("secondNum", -1))
+    third = int(result.get("thirdNum", -1))
     win_pay_100 = int(result.get("winPayoutPer100", 0))
     q_pay_100 = int(result.get("quinellaPayoutPer100", 0))
+    trio_pay_100 = int(result.get("trioPayoutPer100", 0))
+    trifecta_pay_100 = int(result.get("trifectaPayoutPer100", 0))
 
     total_payout = 0
     hit_parts: list[str] = []
@@ -386,12 +389,31 @@ def _evaluate_race_bets(race: dict[str, Any], result: dict[str, Any]) -> tuple[b
                     pay = int(round((unit / 100.0) * q_pay_100))
                     total_payout += pay
                     hit_parts.append(f"馬連{min(winner, second)}-{max(winner, second)}的中({pay:,}円)")
+        elif ("三連複" in b_type or "3連複" in b_type) and combo.count("-") >= 2 and third > 0:
+            p1, p2, p3 = [s.strip() for s in combo.split("-", 2)]
+            g1 = [int(x.strip()) for x in p1.split(",") if x.strip().isdigit()]
+            g2 = [int(x.strip()) for x in p2.split(",") if x.strip().isdigit()]
+            g3 = [int(x.strip()) for x in p3.split(",") if x.strip().isdigit()]
+            trios = [{a, b, c} for a in g1 for b in g2 for c in g3 if len({a, b, c}) == 3]
+            if trios:
+                unit = amt / len(trios)
+                if {winner, second, third} in trios:
+                    pay = int(round((unit / 100.0) * trio_pay_100))
+                    total_payout += pay
+                    hit_parts.append(f"三連複的中({pay:,}円)")
+        elif ("三連単" in b_type or "3連単" in b_type) and ("→" in combo or ">" in combo) and third > 0:
+            sep = "→" if "→" in combo else ">"
+            parts = [int(x.strip()) for x in combo.split(sep) if x.strip().isdigit()]
+            if len(parts) == 3 and parts == [winner, second, third]:
+                pay = int(round((amt / 100.0) * trifecta_pay_100))
+                total_payout += pay
+                hit_parts.append(f"3連単{winner}→{second}→{third}的中!({pay:,}円)")
 
     hit = total_payout > 0
     if hit:
-        note = f"確定1着:{winner}番 / 2着:{second}番。" + "・".join(hit_parts)
+        note = f"確定1着:{winner}番 / 2着:{second}番" + (f" / 3着:{third}番。" if third > 0 else "。") + "・".join(hit_parts)
     else:
-        note = f"確定1着:{winner}番 / 2着:{second}番。推奨買い目は不的中。"
+        note = f"確定1着:{winner}番 / 2着:{second}番" + (f" / 3着:{third}番。" if third > 0 else "。") + "推奨買い目は不的中。"
     return hit, total_payout, note
 
 

@@ -160,7 +160,7 @@ class KeibaWinModel:
 
 
 def build_virtual_bets(horses_sorted: list[dict[str, Any]], stake: int = 1000) -> list[dict[str, Any]]:
-    """印上位馬から仮想1,000円の推奨買い目を自動構築する（閲覧・検証専用）。"""
+    """印上位馬から仮想1,000円の推奨買い目（単勝・馬連・三連複・強気3連単1点）を自動構築する。"""
     if not horses_sorted:
         return []
     top = horses_sorted[0]
@@ -174,12 +174,49 @@ def build_virtual_bets(horses_sorted: list[dict[str, Any]], stake: int = 1000) -
             }
         ]
     second = horses_sorted[1]
-    third = horses_sorted[2] if len(horses_sorted) >= 3 else second
-    win_amt = 500
-    quinella_amt = stake - win_amt
-    est_q_low = round((quinella_amt / 2) * (top["odds"] + second["odds"]) * 0.85)
-    est_q_high = round((quinella_amt / 2) * (top["odds"] + third["odds"]) * 1.15)
-    combo_q = f"{top['num']} - {second['num']}, {third['num']}" if third["num"] != second["num"] else f"{top['num']} - {second['num']}"
+    if len(horses_sorted) == 2:
+        win_amt = 500
+        q_amt = stake - win_amt
+        est_q = round(q_amt * (top["odds"] + second["odds"]) * 0.85)
+        return [
+            {
+                "type": "単勝",
+                "combo": str(top["num"]),
+                "amount": win_amt,
+                "expectedReturn": f"{round(win_amt * top['odds']):,}円",
+            },
+            {
+                "type": "馬連",
+                "combo": f"{top['num']} - {second['num']}",
+                "amount": q_amt,
+                "expectedReturn": f"{est_q:,}円",
+            },
+        ]
+
+    third = horses_sorted[2]
+    fourth = horses_sorted[3] if len(horses_sorted) >= 4 else None
+
+    # 合計1,000円配分: 単勝300円 + 馬連200円(2点) + 三連複400円(2点 or 1点) + 強気3連単100円(1点)
+    win_amt = 300
+    q_amt = 200
+    trio_amt = 400
+    trifecta_amt = max(100, stake - (win_amt + q_amt + trio_amt))
+
+    est_q_low = round((q_amt / 2) * (top["odds"] + second["odds"]) * 0.9)
+    est_q_high = round((q_amt / 2) * (top["odds"] + third["odds"]) * 1.2)
+
+    if fourth is not None:
+        trio_combo = f"{top['num']} - {second['num']} - {third['num']}, {fourth['num']}"
+        est_trio_low = round((trio_amt / 2) * (top["odds"] * second["odds"] * 0.55))
+        est_trio_high = round((trio_amt / 2) * (top["odds"] * fourth["odds"] * 0.75))
+        trio_ret = f"{max(400, est_trio_low):,}円〜{max(800, est_trio_high):,}円"
+    else:
+        trio_combo = f"{top['num']} - {second['num']} - {third['num']}"
+        est_trio = round(trio_amt * (top["odds"] * second["odds"] * 0.55))
+        trio_ret = f"{max(600, est_trio):,}円"
+
+    est_trifecta = round(trifecta_amt * max(12.0, top["odds"] * second["odds"] * third["odds"] * 0.35))
+
     return [
         {
             "type": "単勝",
@@ -189,8 +226,20 @@ def build_virtual_bets(horses_sorted: list[dict[str, Any]], stake: int = 1000) -
         },
         {
             "type": "馬連",
-            "combo": combo_q,
-            "amount": quinella_amt,
+            "combo": f"{top['num']} - {second['num']}, {third['num']}",
+            "amount": q_amt,
             "expectedReturn": f"{est_q_low:,}円〜{est_q_high:,}円",
+        },
+        {
+            "type": "三連複",
+            "combo": trio_combo,
+            "amount": trio_amt,
+            "expectedReturn": trio_ret,
+        },
+        {
+            "type": "3連単（強気1点）",
+            "combo": f"{top['num']} → {second['num']} → {third['num']}",
+            "amount": trifecta_amt,
+            "expectedReturn": f"{est_trifecta:,}円（一撃狙い）",
         },
     ]

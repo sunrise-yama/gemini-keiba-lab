@@ -51,3 +51,40 @@ def test_predict_and_settle_cli_end_to_end_idempotent(tmp_path: Path) -> None:
     # スキーマ準拠の最終確認
     schema = json.loads((tmp_path / "schemas" / "keiba_data.schema.json").read_text(encoding="utf-8"))
     jsonschema.validate(instance=data_after_resettle, schema=schema)
+
+
+def test_virtual_bets_include_trio_and_bold_trifecta_and_settle_correctly() -> None:
+    from keiba_lab.model import build_virtual_bets
+    from keiba_lab.workflow import _evaluate_race_bets
+
+    horses = [
+        {"num": 8, "odds": 4.0},
+        {"num": 9, "odds": 4.6},
+        {"num": 16, "odds": 4.6},
+        {"num": 4, "odds": 6.1},
+    ]
+    bets = build_virtual_bets(horses, stake=1000)
+    types = [b["type"] for b in bets]
+    assert types == ["単勝", "馬連", "三連複", "3連単（強気1点）"]
+    assert sum(b["amount"] for b in bets) == 1000
+    assert bets[3]["combo"] == "8 → 9 → 16"
+    assert bets[3]["amount"] == 100
+
+    # 8 -> 9 -> 16 で完全的中した場合の払戻照合（単勝・馬連・三連複・3連単すべて的中）
+    hit, payout, note = _evaluate_race_bets(
+        {"bets": bets},
+        {
+            "winnerNum": 8,
+            "secondNum": 9,
+            "thirdNum": 16,
+            "winPayoutPer100": 400,
+            "quinellaPayoutPer100": 830,
+            "trioPayoutPer100": 1020,
+            "trifectaPayoutPer100": 3710,
+        },
+    )
+    assert hit is True
+    # 300*4.0 + 100*8.3 + 200*10.2 + 100*37.1 = 1200 + 830 + 2040 + 3710 = 7780
+    assert payout == 7780
+    assert "三連複的中" in note
+    assert "3連単8→9→16的中" in note

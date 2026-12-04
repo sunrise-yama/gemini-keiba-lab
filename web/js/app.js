@@ -714,18 +714,28 @@ function renderPredictions() {
           </div>
           <p class="text-[11px] text-slate-500 leading-snug">戦績検証用の均等配分です。実購入はJRAアプリで手動入力してください。</p>
           <div class="space-y-2">
-            ${race.bets.map(b => `
-              <div class="flex items-center justify-between p-2.5 rounded-lg bg-emerald-50/70 border border-emerald-200/70">
-                <div>
-                  <span class="text-[10px] font-extrabold text-emerald-950 bg-emerald-200/80 px-1.5 py-0.5 rounded">${escapeHtml(b.type)}</span>
-                  <div class="font-extrabold text-sm text-slate-900 mt-1 tabular-nums">${escapeHtml(b.combo)}</div>
+            ${race.bets.map(b => {
+              const isTrifecta = String(b.type || '').includes('3連単') || String(b.type || '').includes('三連単');
+              const cardCls = isTrifecta
+                ? 'bg-rose-50/80 border-rose-200'
+                : 'bg-emerald-50/70 border-emerald-200/70';
+              const tagCls = isTrifecta
+                ? 'text-white bg-rose-600'
+                : 'text-emerald-950 bg-emerald-200/80';
+              const retCls = isTrifecta ? 'text-rose-700' : 'text-emerald-800';
+              return `
+                <div class="flex items-center justify-between p-2.5 rounded-lg border ${cardCls}">
+                  <div>
+                    <span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded ${tagCls}">${escapeHtml(b.type)}</span>
+                    <div class="font-extrabold text-sm text-slate-900 mt-1 tabular-nums">${escapeHtml(b.combo)}</div>
+                  </div>
+                  <div class="text-right tabular-nums">
+                    <div class="text-sm font-extrabold text-slate-900">${Number(b.amount).toLocaleString()}円</div>
+                    <div class="text-[11px] ${retCls} font-semibold">想定 ${escapeHtml(b.expectedReturn)}</div>
+                  </div>
                 </div>
-                <div class="text-right tabular-nums">
-                  <div class="text-sm font-extrabold text-slate-900">${Number(b.amount).toLocaleString()}円</div>
-                  <div class="text-[11px] text-emerald-800 font-semibold">想定 ${escapeHtml(b.expectedReturn)}</div>
-                </div>
-              </div>
-            `).join('')}
+              `;
+            }).join('')}
           </div>
         </div>
 

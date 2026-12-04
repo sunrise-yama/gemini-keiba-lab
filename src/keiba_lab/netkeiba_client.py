@@ -414,6 +414,7 @@ def parse_result_html(html: str) -> dict[str, Any] | None:
     win_payout = _first_payout_by_label("単勝")
     quinella_payout = _first_payout_by_label("馬連")
     trio_payout = _first_payout_by_label("3連複")
+    trifecta_payout = _first_payout_by_label("3連単")
 
     if winner_num is None:
         tr_tan = soup.select_one("tr.Tansho td.Result")
@@ -431,6 +432,7 @@ def parse_result_html(html: str) -> dict[str, Any] | None:
         "winPayoutPer100": win_payout,
         "quinellaPayoutPer100": quinella_payout,
         "trioPayoutPer100": trio_payout,
+        "trifectaPayoutPer100": trifecta_payout,
         "payouts": payouts_list,
         "finalOdds": final_odds,
         "fullResults": full_results,
