@@ -1,6 +1,6 @@
 {
   "weekendStart": "2026-12-05",
-  "predictedAt": "2026-12-05T00:25:53+09:00",
+  "predictedAt": "2026-12-05T00:26:36+09:00",
   "weekend": {
     "days": [
       {
@@ -50,7 +50,7 @@
       "time": "10:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 5,
@@ -149,14 +149,26 @@
         {
           "type": "単勝",
           "combo": "7",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "7 - 10, 9",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "7 - 10 - 9, 5",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "7 → 10 → 9",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050101"
@@ -175,7 +187,7 @@
       "time": "10:30",
       "confidence": "A",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -274,14 +286,26 @@
         {
           "type": "単勝",
           "combo": "11",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "11 - 7, 8",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "11 - 7 - 8, 5",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "11 → 7 → 8",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050102"
@@ -300,7 +324,7 @@
       "time": "11:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 5,
@@ -399,14 +423,26 @@
         {
           "type": "単勝",
           "combo": "9",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "9 - 2, 4",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "9 - 2 - 4, 16",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "9 → 2 → 4",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050103"
@@ -425,7 +461,7 @@
       "time": "11:30",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 7,
@@ -524,14 +560,26 @@
         {
           "type": "単勝",
           "combo": "9",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "9 - 5, 7",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "9 - 5 - 7, 2",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "9 → 5 → 7",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050104"
@@ -550,7 +598,7 @@
       "time": "12:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -649,14 +697,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 5, 6",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 5 - 6, 7",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 5 → 6",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050105"
@@ -675,7 +735,7 @@
       "time": "12:50",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -774,14 +834,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 7, 6",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 7 - 6, 5",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 7 → 6",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050106"
@@ -800,7 +872,7 @@
       "time": "13:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 2,
@@ -899,14 +971,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 7, 8",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 7 - 8, 10",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 7 → 8",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050107"
@@ -925,7 +1009,7 @@
       "time": "13:55",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1024,14 +1108,26 @@
         {
           "type": "単勝",
           "combo": "5",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "5 - 6, 8",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "5 - 6 - 8, 13",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "5 → 6 → 8",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050108"
@@ -1050,7 +1146,7 @@
       "time": "14:30",
       "confidence": "A",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -1149,14 +1245,26 @@
         {
           "type": "単勝",
           "combo": "8",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "8 - 3, 7",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "8 - 3 - 7, 4",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "8 → 3 → 7",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050109"
@@ -1175,7 +1283,7 @@
       "time": "15:05",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 1,
@@ -1274,14 +1382,26 @@
         {
           "type": "単勝",
           "combo": "1",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "1 - 4, 3",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "1 - 4 - 3, 6",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "1 → 4 → 3",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050110"
@@ -1300,7 +1420,7 @@
       "time": "15:45",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1399,14 +1519,26 @@
         {
           "type": "単勝",
           "combo": "7",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "7 - 9, 12",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "7 - 9 - 12, 1",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "7 → 9 → 12",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050111"
@@ -1425,7 +1557,7 @@
       "time": "16:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 3,
@@ -1524,14 +1656,26 @@
         {
           "type": "単勝",
           "combo": "5",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "5 - 16, 4",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "5 - 16 - 4, 8",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "5 → 16 → 4",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202606050112"
@@ -1550,7 +1694,7 @@
       "time": "09:50",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1649,14 +1793,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 10, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 10 - 5, 2",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 10 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050101"
@@ -1675,7 +1831,7 @@
       "time": "10:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 7,
@@ -1774,14 +1930,26 @@
         {
           "type": "単勝",
           "combo": "12",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "12 - 2, 14",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "12 - 2 - 14, 1",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "12 → 2 → 14",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050102"
@@ -1800,7 +1968,7 @@
       "time": "10:50",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1899,14 +2067,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 9, 7",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 9 - 7, 2",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 9 → 7",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050103"
@@ -1925,7 +2105,7 @@
       "time": "11:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 2,
@@ -2024,14 +2204,26 @@
         {
           "type": "単勝",
           "combo": "2",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "2 - 5, 1",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "2 - 5 - 1, 6",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "2 → 5 → 1",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050104"
@@ -2050,7 +2242,7 @@
       "time": "12:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2149,14 +2341,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 7, 6",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 7 - 6, 5",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 7 → 6",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050105"
@@ -2175,7 +2379,7 @@
       "time": "12:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2274,14 +2478,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 7, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 7 - 5, 6",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 7 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050106"
@@ -2300,7 +2516,7 @@
       "time": "13:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2399,14 +2615,26 @@
         {
           "type": "単勝",
           "combo": "4",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "4 - 1, 7",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "4 - 1 - 7, 3",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "4 → 1 → 7",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050107"
@@ -2425,7 +2653,7 @@
       "time": "13:45",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 2,
@@ -2524,14 +2752,26 @@
         {
           "type": "単勝",
           "combo": "2",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "2 - 6, 3",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "2 - 6 - 3, 7",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "2 → 6 → 3",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050108"
@@ -2550,7 +2790,7 @@
       "time": "14:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -2649,14 +2889,26 @@
         {
           "type": "単勝",
           "combo": "16",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "16 - 11, 12",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "16 - 11 - 12, 4",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "16 → 11 → 12",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050109"
@@ -2675,7 +2927,7 @@
       "time": "14:55",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2774,14 +3026,26 @@
         {
           "type": "単勝",
           "combo": "6",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "6 - 14, 12",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "6 - 14 - 12, 4",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "6 → 14 → 12",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050110"
@@ -2800,7 +3064,7 @@
       "time": "15:30",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 7,
@@ -2899,14 +3163,26 @@
         {
           "type": "単勝",
           "combo": "14",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "14 - 15, 13",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "14 - 15 - 13, 4",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "14 → 15 → 13",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050111"
@@ -2925,7 +3201,7 @@
       "time": "16:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 5,
@@ -3024,14 +3300,26 @@
         {
           "type": "単勝",
           "combo": "7",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "7 - 9, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "7 - 9 - 5, 8",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "7 → 9 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202609050112"
@@ -3050,7 +3338,7 @@
       "time": "09:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -3149,14 +3437,26 @@
         {
           "type": "単勝",
           "combo": "6",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "6 - 4, 15",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "6 - 4 - 15, 11",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "6 → 4 → 15",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040101"
@@ -3175,7 +3475,7 @@
       "time": "10:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -3274,14 +3574,26 @@
         {
           "type": "単勝",
           "combo": "13",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "13 - 12, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "13 - 12 - 5, 2",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "13 → 12 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040102"
@@ -3300,7 +3612,7 @@
       "time": "10:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 6,
@@ -3399,14 +3711,26 @@
         {
           "type": "単勝",
           "combo": "11",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "11 - 2, 1",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "11 - 2 - 1, 3",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "11 → 2 → 1",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040103"
@@ -3425,7 +3749,7 @@
       "time": "11:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -3524,14 +3848,26 @@
         {
           "type": "単勝",
           "combo": "12",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "12 - 9, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "12 - 9 - 5, 8",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "12 → 9 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040104"
@@ -3550,7 +3886,7 @@
       "time": "12:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 7,
@@ -3649,14 +3985,26 @@
         {
           "type": "単勝",
           "combo": "15",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "15 - 17, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "15 - 17 - 5, 8",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "15 → 17 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040105"
@@ -3675,7 +4023,7 @@
       "time": "12:30",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 6,
@@ -3774,14 +4122,26 @@
         {
           "type": "単勝",
           "combo": "9",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "9 - 6, 13",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "9 - 6 - 13, 5",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "9 → 6 → 13",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040106"
@@ -3800,7 +4160,7 @@
       "time": "13:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -3899,14 +4259,26 @@
         {
           "type": "単勝",
           "combo": "13",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "13 - 3, 14",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "13 - 3 - 14, 11",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "13 → 3 → 14",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040107"
@@ -3925,7 +4297,7 @@
       "time": "13:30",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 5,
@@ -4024,14 +4396,26 @@
         {
           "type": "単勝",
           "combo": "9",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "9 - 17, 18",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "9 - 17 - 18, 11",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "9 → 17 → 18",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040108"
@@ -4050,7 +4434,7 @@
       "time": "14:05",
       "confidence": "A",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 3,
@@ -4149,14 +4533,26 @@
         {
           "type": "単勝",
           "combo": "3",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "3 - 7, 8",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "3 - 7 - 8, 1",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "3 → 7 → 8",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040109"
@@ -4175,7 +4571,7 @@
       "time": "14:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 4,
@@ -4274,14 +4670,26 @@
         {
           "type": "単勝",
           "combo": "8",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "8 - 7, 14",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "8 - 7 - 14, 9",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "8 → 7 → 14",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040110"
@@ -4300,7 +4708,7 @@
       "time": "15:15",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 7,
@@ -4399,14 +4807,26 @@
         {
           "type": "単勝",
           "combo": "9",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "9 - 5, 2",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "9 - 5 - 2, 8",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "9 → 5 → 2",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040111"
@@ -4425,7 +4845,7 @@
       "time": "16:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 6,
@@ -4524,14 +4944,26 @@
         {
           "type": "単勝",
           "combo": "11",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "11 - 16, 4",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "11 - 16 - 4, 10",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "11 → 16 → 4",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040112"
@@ -4550,7 +4982,7 @@
       "time": "15:40",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:25:53+09:00",
+      "predictedAt": "2026-12-05T00:26:36+09:00",
       "horses": [
         {
           "waku": 8,
@@ -4649,14 +5081,26 @@
         {
           "type": "単勝",
           "combo": "15",
-          "amount": 500,
-          "expectedReturn": "6,000円"
+          "amount": 300,
+          "expectedReturn": "3,600円"
         },
         {
           "type": "馬連",
           "combo": "15 - 12, 5",
-          "amount": 500,
-          "expectedReturn": "5,100円〜6,900円"
+          "amount": 200,
+          "expectedReturn": "2,160円〜2,880円"
+        },
+        {
+          "type": "三連複",
+          "combo": "15 - 12 - 5, 11",
+          "amount": 400,
+          "expectedReturn": "15,840円〜21,600円"
+        },
+        {
+          "type": "3連単（強気1点）",
+          "combo": "15 → 12 → 5",
+          "amount": 100,
+          "expectedReturn": "60,480円（一撃狙い）"
         }
       ],
       "netkeibaRaceId": "202607040211"
