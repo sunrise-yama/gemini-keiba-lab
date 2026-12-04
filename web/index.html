@@ -101,9 +101,18 @@
           データ連携・仕様
         </button>
       </div>
-      <div class="hidden md:flex items-center gap-2 text-xs text-slate-500 whitespace-nowrap shrink-0">
-        <span>注目ピン留め</span>
-        <span id="pin-count-badge" class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold tabular-nums">0件</span>
+      <div class="flex items-center gap-2 text-xs text-slate-500 whitespace-nowrap shrink-0">
+        <a
+          href="https://github.com/sunrise-yama/gemini-keiba-lab/actions/workflows/update-keiba-data.yml"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-2.5 py-1 rounded-md bg-slate-900 hover:bg-slate-800 text-white text-[11px] font-bold transition"
+          title="GitHub Actionsから最新データを手動更新"
+        >
+          データ更新
+        </a>
+        <span class="hidden md:inline">注目ピン留め</span>
+        <span id="pin-count-badge" class="hidden md:inline px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold tabular-nums">0件</span>
       </div>
     </div>
   </nav>

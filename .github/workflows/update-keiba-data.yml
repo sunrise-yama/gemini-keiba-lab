@@ -4,14 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "実行する更新内容（predict=予想取得 / settle=確定全着順＆払戻更新 / both=両方）"
+        description: "実行する更新内容を選んでください"
         required: true
-        default: "predict"
+        default: "予想を作成（レース前）"
         type: choice
         options:
-          - predict
-          - settle
-          - both
+          - "予想を作成（レース前）"
+          - "結果・払戻を更新（レース後）"
+          - "両方まとめて実行"
       sat_date:
         description: "対象土曜日の日付 YYYY-MM-DD（空欄なら直近の土日を自動判定）"
         required: false
@@ -66,9 +66,9 @@ jobs:
           ACTION="$INPUT_ACTION"
           if [ -z "$ACTION" ]; then
             if [ "$CRON_EXPR" = "0 10 * * 0" ]; then
-              ACTION="settle"
+              ACTION="結果・払戻を更新（レース後）"
             else
-              ACTION="predict"
+              ACTION="予想を作成（レース前）"
             fi
           fi
           echo "Selected action: $ACTION"
@@ -78,11 +78,11 @@ jobs:
             SAT_ARGS="--sat-date $INPUT_SAT_DATE"
           fi
 
-          if [ "$ACTION" = "predict" ] || [ "$ACTION" = "both" ]; then
+          if [ "$ACTION" = "予想を作成（レース前）" ] || [ "$ACTION" = "両方まとめて実行" ] || [ "$ACTION" = "predict" ] || [ "$ACTION" = "both" ]; then
             uv run keiba-predict --source netkeiba --mode live $SAT_ARGS
           fi
 
-          if [ "$ACTION" = "settle" ] || [ "$ACTION" = "both" ]; then
+          if [ "$ACTION" = "結果・払戻を更新（レース後）" ] || [ "$ACTION" = "両方まとめて実行" ] || [ "$ACTION" = "settle" ] || [ "$ACTION" = "both" ]; then
             uv run keiba-settle --source netkeiba
           fi
 
