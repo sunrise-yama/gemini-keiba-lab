@@ -1,6 +1,6 @@
 {
   "weekendStart": "2026-12-05",
-  "predictedAt": "2026-12-05T00:26:36+09:00",
+  "predictedAt": "2026-12-05T00:29:59+09:00",
   "weekend": {
     "days": [
       {
@@ -50,7 +50,7 @@
       "time": "10:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 5,
@@ -187,7 +187,7 @@
       "time": "10:30",
       "confidence": "A",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
@@ -324,7 +324,7 @@
       "time": "11:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 5,
@@ -461,7 +461,7 @@
       "time": "11:30",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 7,
@@ -598,7 +598,7 @@
       "time": "12:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -735,7 +735,7 @@
       "time": "12:50",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -872,7 +872,7 @@
       "time": "13:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 2,
@@ -1009,7 +1009,7 @@
       "time": "13:55",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1146,7 +1146,7 @@
       "time": "14:30",
       "confidence": "A",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
@@ -1283,7 +1283,7 @@
       "time": "15:05",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 1,
@@ -1420,7 +1420,7 @@
       "time": "15:45",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1557,7 +1557,7 @@
       "time": "16:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 3,
@@ -1694,7 +1694,7 @@
       "time": "09:50",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -1831,7 +1831,7 @@
       "time": "10:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 7,
@@ -1968,7 +1968,7 @@
       "time": "10:50",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2105,7 +2105,7 @@
       "time": "11:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 2,
@@ -2242,7 +2242,7 @@
       "time": "12:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2379,7 +2379,7 @@
       "time": "12:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2516,7 +2516,7 @@
       "time": "13:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -2653,7 +2653,7 @@
       "time": "13:45",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 2,
@@ -2790,7 +2790,7 @@
       "time": "14:20",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
@@ -2927,7 +2927,7 @@
       "time": "14:55",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -3064,7 +3064,7 @@
       "time": "15:30",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 7,
@@ -3201,7 +3201,7 @@
       "time": "16:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 5,
@@ -3338,7 +3338,7 @@
       "time": "09:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -3475,7 +3475,7 @@
       "time": "10:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
@@ -3612,7 +3612,7 @@
       "time": "10:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 6,
@@ -3749,7 +3749,7 @@
       "time": "11:10",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
@@ -3886,7 +3886,7 @@
       "time": "12:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 7,
@@ -4023,7 +4023,7 @@
       "time": "12:30",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 6,
@@ -4160,7 +4160,7 @@
       "time": "13:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
@@ -4297,7 +4297,7 @@
       "time": "13:30",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 5,
@@ -4434,7 +4434,7 @@
       "time": "14:05",
       "confidence": "A",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 3,
@@ -4571,7 +4571,7 @@
       "time": "14:40",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 4,
@@ -4708,7 +4708,7 @@
       "time": "15:15",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 7,
@@ -4845,7 +4845,7 @@
       "time": "16:00",
       "confidence": "B",
       "analysisMode": "定量モデル（LightGBM自動）",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 6,
@@ -4982,7 +4982,7 @@
       "time": "15:40",
       "confidence": "B",
       "analysisMode": "定量モデル + 定性メモ枠",
-      "predictedAt": "2026-12-05T00:26:36+09:00",
+      "predictedAt": "2026-12-05T00:29:59+09:00",
       "horses": [
         {
           "waku": 8,
