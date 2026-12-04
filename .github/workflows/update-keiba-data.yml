@@ -1,0 +1,121 @@
+name: Update Keiba Data & Deploy Pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "実行する更新内容（predict=予想取得 / settle=確定全着順＆払戻更新 / both=両方）"
+        required: true
+        default: "predict"
+        type: choice
+        options:
+          - predict
+          - settle
+          - both
+      sat_date:
+        description: "対象土曜日の日付 YYYY-MM-DD（空欄なら直近の土日を自動判定）"
+        required: false
+        default: ""
+        type: string
+  schedule:
+    # 毎週土曜 07:00 JST (金曜 22:00 UTC): 週末全レース予想を取得
+    - cron: "0 22 * * 5"
+    # 毎週日曜 07:00 JST (土曜 22:00 UTC): 日曜枠順確定後の最新予想を再取得
+    - cron: "0 22 * * 6"
+    # 毎週日曜 19:00 JST (日曜 10:00 UTC): 確定全着順＆全8券種払戻金を照合・更新
+    - cron: "0 10 * * 0"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "keiba-update-and-pages"
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Restore netkeiba HTML cache
+        uses: actions/cache@v4
+        with:
+          path: cache/netkeiba
+          key: netkeiba-cache-${{ github.run_id }}
+          restore-keys: |
+            netkeiba-cache-
+
+      - name: Sync Python 3.12 environment
+        run: uv sync --python 3.12
+
+      - name: Run keiba-predict / keiba-settle
+        env:
+          INPUT_ACTION: ${{ github.event.inputs.action }}
+          INPUT_SAT_DATE: ${{ github.event.inputs.sat_date }}
+          CRON_EXPR: ${{ github.event.schedule }}
+        run: |
+          ACTION="$INPUT_ACTION"
+          if [ -z "$ACTION" ]; then
+            if [ "$CRON_EXPR" = "0 10 * * 0" ]; then
+              ACTION="settle"
+            else
+              ACTION="predict"
+            fi
+          fi
+          echo "Selected action: $ACTION"
+
+          SAT_ARGS=""
+          if [ -n "$INPUT_SAT_DATE" ]; then
+            SAT_ARGS="--sat-date $INPUT_SAT_DATE"
+          fi
+
+          if [ "$ACTION" = "predict" ] || [ "$ACTION" = "both" ]; then
+            uv run keiba-predict --source netkeiba --mode live $SAT_ARGS
+          fi
+
+          if [ "$ACTION" = "settle" ] || [ "$ACTION" = "both" ]; then
+            uv run keiba-settle --source netkeiba
+          fi
+
+      - name: Commit & push updated JSON to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/keiba_data.json data/keiba_data.json data/predictions/ data/results/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            TS=$(TZ=Asia/Tokyo date "+%Y-%m-%d %H:%M JST")
+            git commit -m "Auto-update keiba data ($TS)"
+            git push origin HEAD:main
+          fi
+
+  deploy:
+    needs: update-data
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload web/ artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "web"
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

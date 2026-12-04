@@ -358,9 +358,19 @@
               起動時に <code class="px-1.5 py-0.5 bg-slate-100 rounded text-slate-800">./data/keiba_data.json</code> を自動読み込みします。別のJSONファイルをローカルで一時検証することも可能です。
             </p>
           </div>
-          <button id="reload-json-btn" class="px-3.5 py-2 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition shrink-0">
-            最新JSONを再読込
-          </button>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="https://github.com/sunrise-yama/gemini-keiba-lab/actions/workflows/update-keiba-data.yml"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition"
+            >
+              スマホからデータ更新（GitHub Actions）
+            </a>
+            <button id="reload-json-btn" class="px-3.5 py-2 rounded-lg bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition">
+              最新JSONを再読込
+            </button>
+          </div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
