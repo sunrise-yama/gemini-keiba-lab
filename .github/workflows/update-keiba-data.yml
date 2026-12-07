@@ -17,13 +17,6 @@ on:
         required: false
         default: ""
         type: string
-  schedule:
-    # 毎週土曜 07:00 JST (金曜 22:00 UTC): 週末全レース予想を取得
-    - cron: "0 22 * * 5"
-    # 毎週日曜 07:00 JST (土曜 22:00 UTC): 日曜枠順確定後の最新予想を再取得
-    - cron: "0 22 * * 6"
-    # 毎週日曜 19:00 JST (日曜 10:00 UTC): 確定全着順＆全8券種払戻金を照合・更新
-    - cron: "0 10 * * 0"
 
 permissions:
   contents: write
